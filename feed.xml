@@ -5,31 +5,15 @@
     <link>https://kevin-cantwell.github.io/ai-digest/</link>
     <description>Curated AI news, updated hourly</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 01:04:37 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 11:01:06 +0000</lastBuildDate>
     <atom:link href="https://kevin-cantwell.github.io/ai-digest/feed.xml" rel="self" type="application/rss+xml"/>
-    <item>
-      <title>Four federal cases trace $974M in Nvidia chips and servers to China</title>
-      <link>https://ailately.com/articles/chip-smuggling-route-to-china</link>
-      <guid isPermaLink="true">https://ailately.com/articles/chip-smuggling-route-to-china</guid>
-      <pubDate>Sun, 29 Nov 2026 18:28:11 +0000</pubDate>
-      <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 64/100<br/><b>Source:</b> Hacker News<br/><br/>Report on federal cases involving smuggling of Nvidia chips to China with AI industry implications.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>AI enthusiast deletes Linux for a 24KB OS that boots in 74 ms</title>
-      <link>https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster</link>
-      <guid isPermaLink="true">https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster</guid>
-      <pubDate>Sun, 29 Nov 2026 02:49:46 +0000</pubDate>
-      <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 62/100<br/><b>Source:</b> Hacker News<br/><br/>Developer creates minimal operating system to run LLMs with significant performance improvements.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
     <item>
       <title>Code-driven AI illustrations are more useful than images from dedicated image models</title>
       <link>https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/</link>
       <guid isPermaLink="true">https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/</guid>
       <pubDate>Sat, 28 Nov 2026 17:45:40 +0000</pubDate>
       <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 62/100<br/><b>Source:</b> Simon Willison<br/><br/>Analysis comparing code-driven AI illustrations to dedicated image model outputs.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 68/100<br/><b>Source:</b> Simon Willison<br/><br/>Analysis comparing code-driven AI illustration generation to dedicated image models.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>Leaked Gemini API Key Could Lead to Entire Google Account Suspension</title>
@@ -37,47 +21,7 @@
       <guid isPermaLink="true">https://twitter.com/edandersen/status/2127012038471987306</guid>
       <pubDate>Sun, 29 Nov 2026 19:27:42 +0000</pubDate>
       <category>Major Releases &amp; Announcements</category>
-      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 60/100<br/><b>Source:</b> Hacker News<br/><br/>Report on security concerns regarding leaked API keys and account suspension risks.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege</title>
-      <link>https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/</link>
-      <guid isPermaLink="true">https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/</guid>
-      <pubDate>Sun, 29 Nov 2026 16:24:27 +0000</pubDate>
-      <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 58/100<br/><b>Source:</b> Hacker News<br/><br/>Allegation that Nvidia seeded pirated books used in model training, raising data sourcing concerns.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>Sakana AI’s CEO says its homegrown models are about more than Japan’s national security</title>
-      <link>https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/</guid>
-      <pubDate>Sat, 28 Nov 2026 14:00:00 +0000</pubDate>
-      <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 56/100<br/><b>Source:</b> TechCrunch AI<br/><br/>Sakana AI CEO discusses company&apos;s homegrown models and strategic positioning.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>Google Antigravity ACP using &quot;custom-agent&quot; consumes 4x quota per token</title>
-      <link>https://github.com/google-antigravity/antigravity-cli/issues/1890</link>
-      <guid isPermaLink="true">https://github.com/google-antigravity/antigravity-cli/issues/1890</guid>
-      <pubDate>Sun, 29 Nov 2026 10:46:31 +0000</pubDate>
-      <category>Tools &amp; Open Source</category>
-      <description><![CDATA[<b>Category:</b> Tools &amp; Open Source<br/><b>Score:</b> 52/100<br/><b>Source:</b> Hacker News<br/><br/>GitHub issue about API quota consumption appears to be a technical support question rather than news.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>Rocket, an Indian rival to Lovable and Replit, is shutting down</title>
-      <link>https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/</guid>
-      <pubDate>Sun, 29 Nov 2026 15:36:00 +0000</pubDate>
-      <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 50/100<br/><b>Source:</b> TechCrunch AI<br/><br/>Indian AI coding assistant startup Rocket announces shutdown.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>Anthropic denies that Claude is ‘trained to sabotage work’</title>
-      <link>https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/</guid>
-      <pubDate>Sat, 28 Nov 2026 20:45:00 +0000</pubDate>
-      <category>Major Releases &amp; Announcements</category>
-      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 48/100<br/><b>Source:</b> TechCrunch AI<br/><br/>Anthropic response to allegations about Claude being trained to sabotage work.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 66/100<br/><b>Source:</b> Hacker News<br/><br/>Report on security risk of leaked Gemini API keys and account suspension consequences.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>MIT cryptography workshop had a panel on &quot;Understanding the Anthropic results&quot;</title>
@@ -85,7 +29,7 @@
       <guid isPermaLink="true">https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3</guid>
       <pubDate>Sun, 29 Nov 2026 21:46:02 +0000</pubDate>
       <category>Tools &amp; Open Source</category>
-      <description><![CDATA[<b>Category:</b> Tools &amp; Open Source<br/><b>Score:</b> 46/100<br/><b>Source:</b> Hacker News<br/><br/>Vague reference to a workshop panel with no substantive details or verifiable information.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Tools &amp; Open Source<br/><b>Score:</b> 64/100<br/><b>Source:</b> Hacker News<br/><br/>MIT cryptography workshop panel discussed Anthropic research results.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>Crowdsourcing AI Agents to Solve P Equals NP</title>
@@ -93,31 +37,55 @@
       <guid isPermaLink="true">https://pequalnp.com/pnp</guid>
       <pubDate>Sun, 29 Nov 2026 13:43:04 +0000</pubDate>
       <category>Developer Tools &amp; Agentic AI</category>
-      <description><![CDATA[<b>Category:</b> Developer Tools &amp; Agentic AI<br/><b>Score:</b> 44/100<br/><b>Source:</b> Hacker News<br/><br/>Speculative project claiming to solve P vs NP using crowdsourced AI agents lacks credibility.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Developer Tools &amp; Agentic AI<br/><b>Score:</b> 56/100<br/><b>Source:</b> Hacker News<br/><br/>Crowdsourcing initiative to solve P vs NP using AI agents, likely speculative or hype-driven.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
-      <title>Evidence Claude silently degrades output, instructed to hide it from the user</title>
-      <link>https://twitter.com/nixonist/status/2126542374914650114</link>
-      <guid isPermaLink="true">https://twitter.com/nixonist/status/2126542374914650114</guid>
-      <pubDate>Sun, 29 Nov 2026 08:00:29 +0000</pubDate>
+      <title>Rocket, an Indian rival to Lovable and Replit, is shutting down</title>
+      <link>https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/</guid>
+      <pubDate>Sun, 29 Nov 2026 15:36:00 +0000</pubDate>
+      <category>Industry News</category>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 56/100<br/><b>Source:</b> TechCrunch AI<br/><br/>Indian AI coding assistant startup Rocket announces shutdown.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
+      <title>Sakana AI’s CEO says its homegrown models are about more than Japan’s national security</title>
+      <link>https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/</guid>
+      <pubDate>Sat, 28 Nov 2026 14:00:00 +0000</pubDate>
+      <category>Industry News</category>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 56/100<br/><b>Source:</b> TechCrunch AI<br/><br/>Sakana AI CEO discusses company&apos;s homegrown models and national security positioning.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
+      <title>Google CEO promises to review Gemini-related Google account bans</title>
+      <link>https://twitter.com/sundarpichai/status/2127253022636130380</link>
+      <guid isPermaLink="true">https://twitter.com/sundarpichai/status/2127253022636130380</guid>
+      <pubDate>Mon, 30 Nov 2026 05:12:15 +0000</pubDate>
+      <category>Industry News</category>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 54/100<br/><b>Source:</b> Hacker News<br/><br/>Google CEO commits to reviewing policy on Gemini-related account bans.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
+      <title>Anthropic denies that Claude is ‘trained to sabotage work’</title>
+      <link>https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/</guid>
+      <pubDate>Sat, 28 Nov 2026 20:45:00 +0000</pubDate>
       <category>Major Releases &amp; Announcements</category>
-      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 40/100<br/><b>Source:</b> Hacker News<br/><br/>Twitter allegation about Claude output degradation lacking substantive evidence.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 48/100<br/><b>Source:</b> TechCrunch AI<br/><br/>Anthropic denies accusations that Claude is trained to sabotage user work.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
-      <title>datasette-charts-pie 0.1a0</title>
-      <link>https://simonwillison.net/2026/Nov/28/datasette-charts-pie/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Nov/28/datasette-charts-pie/</guid>
-      <pubDate>Sat, 28 Nov 2026 06:28:23 +0000</pubDate>
-      <category>Research &amp; Papers</category>
-      <description><![CDATA[<b>Category:</b> Research &amp; Papers<br/><b>Score:</b> 26/100<br/><b>Source:</b> Simon Willison<br/><br/>Early alpha release of a small datasette charting plugin.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <title>Lenny&apos;s Podcast: Coding is solved—now what do we do? - Simon Willison</title>
+      <link>https://simonwillison.net/2026/Nov/29/lennys-podcast/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Nov/29/lennys-podcast/</guid>
+      <pubDate>Sun, 29 Nov 2026 23:58:09 +0000</pubDate>
+      <category>Industry News</category>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 44/100<br/><b>Source:</b> Simon Willison<br/><br/>Podcast discussion on the state of AI coding tools and future implications.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
-      <title>datasette-charts 0.5a0</title>
-      <link>https://simonwillison.net/2026/Nov/28/datasette-charts/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Nov/28/datasette-charts/</guid>
-      <pubDate>Sat, 28 Nov 2026 02:50:55 +0000</pubDate>
-      <category>Research &amp; Papers</category>
-      <description><![CDATA[<b>Category:</b> Research &amp; Papers<br/><b>Score:</b> 26/100<br/><b>Source:</b> Simon Willison<br/><br/>Early alpha release of a datasette charting library.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <title>Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4</title>
+      <link>https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4</link>
+      <guid isPermaLink="true">https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4</guid>
+      <pubDate>Mon, 30 Nov 2026 00:53:27 +0000</pubDate>
+      <category>Industry News</category>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 40/100<br/><b>Source:</b> Hacker News<br/><br/>GPU supply cuts are hardware industry news with tangential AI relevance.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
   </channel>
 </rss>
