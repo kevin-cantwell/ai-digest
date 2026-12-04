@@ -5,39 +5,23 @@
     <link>https://kevin-cantwell.github.io/ai-digest/</link>
     <description>Curated AI news, updated hourly</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 09:27:51 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 18:42:12 +0000</lastBuildDate>
     <atom:link href="https://kevin-cantwell.github.io/ai-digest/feed.xml" rel="self" type="application/rss+xml"/>
-    <item>
-      <title>MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model</title>
-      <link>https://github.com/MiniMax-AI/MiniMax-M4</link>
-      <guid isPermaLink="true">https://github.com/MiniMax-AI/MiniMax-M4</guid>
-      <pubDate>Thu, 03 Dec 2026 15:52:34 +0000</pubDate>
-      <category>Tools &amp; Open Source</category>
-      <description><![CDATA[<b>Category:</b> Tools &amp; Open Source<br/><b>Score:</b> 88/100<br/><b>Source:</b> Hacker News<br/><br/>MiniMax releases M4, an open-weight natively multimodal Mixture-of-Experts model.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>Mistral Crash Dynamics, aka Crashtral</title>
-      <link>https://mistral.ai/news/mistral-crash-dynamics/</link>
-      <guid isPermaLink="true">https://mistral.ai/news/mistral-crash-dynamics/</guid>
-      <pubDate>Thu, 03 Dec 2026 14:02:25 +0000</pubDate>
-      <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 82/100<br/><b>Source:</b> Hacker News<br/><br/>Mistral AI announces Crash Dynamics, a new technical capability or product.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
     <item>
       <title>How we measure alignment</title>
       <link>https://openai.com/index/how-we-measure-alignment</link>
       <guid isPermaLink="true">https://openai.com/index/how-we-measure-alignment</guid>
       <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
       <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 80/100<br/><b>Source:</b> OpenAI Blog<br/><br/>OpenAI publishes methodology for measuring AI alignment.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 86/100<br/><b>Source:</b> OpenAI Blog<br/><br/>OpenAI publishes methodology for measuring AI alignment in models.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
-      <title>Prelude 9B open European model</title>
-      <link>https://openeurollm.eu/blog/prelude-announcement</link>
-      <guid isPermaLink="true">https://openeurollm.eu/blog/prelude-announcement</guid>
-      <pubDate>Thu, 03 Dec 2026 17:32:51 +0000</pubDate>
+      <title>Did AI rediscover a cryptographic attack NSA had known since 2015?</title>
+      <link>https://an.dywa.ng/ecc.html</link>
+      <guid isPermaLink="true">https://an.dywa.ng/ecc.html</guid>
+      <pubDate>Fri, 04 Dec 2026 16:00:11 +0000</pubDate>
       <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 76/100<br/><b>Source:</b> Hacker News<br/><br/>Open European LLM project releases Prelude 9B model.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 76/100<br/><b>Source:</b> Hacker News<br/><br/>Analysis of whether AI discovered an ECC cryptographic attack previously unknown to public but known to NSA.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>Honeypots that hack the hacking agent back</title>
@@ -45,15 +29,7 @@
       <guid isPermaLink="true">https://github.com/NebuSec/ArtexPot</guid>
       <pubDate>Thu, 03 Dec 2026 21:20:34 +0000</pubDate>
       <category>Tools &amp; Open Source</category>
-      <description><![CDATA[<b>Category:</b> Tools &amp; Open Source<br/><b>Score:</b> 72/100<br/><b>Source:</b> Hacker News<br/><br/>Security research on honeypot systems designed to counter malicious AI agents.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>AWS is making Anthropic Claude available on-premises for the first time</title>
-      <link>https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/</guid>
-      <pubDate>Wed, 02 Dec 2026 14:00:00 +0000</pubDate>
-      <category>Major Releases &amp; Announcements</category>
-      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 72/100<br/><b>Source:</b> TechCrunch AI<br/><br/>AWS announces on-premises deployment option for Anthropic Claude.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Tools &amp; Open Source<br/><b>Score:</b> 76/100<br/><b>Source:</b> Hacker News<br/><br/>GitHub project demonstrates honeypot techniques that can reverse-engineer and counter AI-based hacking agents.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>Dew’s new web browser is an Arc alternative with AI agents</title>
@@ -61,15 +37,15 @@
       <guid isPermaLink="true">https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/</guid>
       <pubDate>Thu, 03 Dec 2026 15:17:42 +0000</pubDate>
       <category>Developer Tools &amp; Agentic AI</category>
-      <description><![CDATA[<b>Category:</b> Developer Tools &amp; Agentic AI<br/><b>Score:</b> 70/100<br/><b>Source:</b> TechCrunch AI<br/><br/>Dew launches web browser featuring AI agents as Arc alternative.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Developer Tools &amp; Agentic AI<br/><b>Score:</b> 76/100<br/><b>Source:</b> TechCrunch AI<br/><br/>New web browser Dew announced with AI agents as core feature, positioning as Arc alternative.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
-      <title>OpenAI rolls out Dots agent to ChatGPT Plus</title>
-      <link>https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/</guid>
-      <pubDate>Wed, 02 Dec 2026 14:35:00 +0000</pubDate>
-      <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 68/100<br/><b>Source:</b> TechCrunch AI<br/><br/>OpenAI releases Dots agent feature to ChatGPT Plus subscribers.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <title>Anthropic&apos;s Claude Still Falls for Old Jailbreak Exploits</title>
+      <link>https://spectrum.ieee.org/anthropic-ipo-security</link>
+      <guid isPermaLink="true">https://spectrum.ieee.org/anthropic-ipo-security</guid>
+      <pubDate>Fri, 04 Dec 2026 18:03:19 +0000</pubDate>
+      <category>Major Releases &amp; Announcements</category>
+      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 70/100<br/><b>Source:</b> Hacker News<br/><br/>Security research shows Claude AI model remains vulnerable to known jailbreak exploits.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>Intuit and OpenAI build NightFalcon to secure complex workflows</title>
@@ -77,15 +53,7 @@
       <guid isPermaLink="true">https://openai.com/business/customer-stories/intuit</guid>
       <pubDate>Thu, 03 Dec 2026 14:00:00 +0000</pubDate>
       <category>Developer Tools &amp; Agentic AI</category>
-      <description><![CDATA[<b>Category:</b> Developer Tools &amp; Agentic AI<br/><b>Score:</b> 66/100<br/><b>Source:</b> OpenAI Blog<br/><br/>Intuit and OpenAI partnership case study on workflow automation tool.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>The demand for frontier intelligence</title>
-      <link>https://openai.com/index/the-demand-for-frontier-intelligence</link>
-      <guid isPermaLink="true">https://openai.com/index/the-demand-for-frontier-intelligence</guid>
-      <pubDate>Wed, 02 Dec 2026 20:00:00 +0000</pubDate>
-      <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 66/100<br/><b>Source:</b> OpenAI Blog<br/><br/>OpenAI opinion piece on demand for frontier AI capabilities.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Developer Tools &amp; Agentic AI<br/><b>Score:</b> 66/100<br/><b>Source:</b> OpenAI Blog<br/><br/>Intuit and OpenAI announce NightFalcon, a tool for securing complex workflows using AI.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>Deep Dive on Grok Bot 1.0 — Lauren Tan &amp; Matt Palmer, SpaceXSI</title>
@@ -93,7 +61,31 @@
       <guid isPermaLink="true">https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/</guid>
       <pubDate>Fri, 04 Dec 2026 04:16:07 +0000</pubDate>
       <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 66/100<br/><b>Source:</b> Latent Space<br/><br/>Deep dive discussion on Grok Bot 1.0 from SpaceX.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 66/100<br/><b>Source:</b> Latent Space<br/><br/>Deep dive discussion on Grok Bot 1.0 from X/SpaceX integration.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
+      <title>Intellectual Debt After Generative AI</title>
+      <link>https://www.noemamag.com/intellectual-debt-after-generative-ai/</link>
+      <guid isPermaLink="true">https://www.noemamag.com/intellectual-debt-after-generative-ai/</guid>
+      <pubDate>Fri, 04 Dec 2026 07:24:44 +0000</pubDate>
+      <category>Industry News</category>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 64/100<br/><b>Source:</b> Hacker News<br/><br/>Essay on intellectual debt and knowledge fragmentation introduced by generative AI.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
+      <title>The biggest obstacle to runaway AI is paying for compute</title>
+      <link>https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/</guid>
+      <pubDate>Fri, 04 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Industry News</category>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 62/100<br/><b>Source:</b> TechCrunch AI<br/><br/>Analysis of computational costs as the primary constraint limiting AI scaling and capabilities.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
+      <title>Expanding AI access for California’s public servants</title>
+      <link>https://openai.com/index/expanding-ai-access-california-government</link>
+      <guid isPermaLink="true">https://openai.com/index/expanding-ai-access-california-government</guid>
+      <pubDate>Fri, 04 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Industry News</category>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 60/100<br/><b>Source:</b> OpenAI Blog<br/><br/>OpenAI announces AI access expansion for California government agencies.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>OpenAI Is Struggling to Raise Capital: &quot;Air has come out of the bubble&quot;</title>
@@ -101,15 +93,7 @@
       <guid isPermaLink="true">https://futurism.com/artificial-intelligence/openai-financial-trouble</guid>
       <pubDate>Fri, 04 Dec 2026 04:14:12 +0000</pubDate>
       <category>Tools &amp; Open Source</category>
-      <description><![CDATA[<b>Category:</b> Tools &amp; Open Source<br/><b>Score:</b> 58/100<br/><b>Source:</b> Hacker News<br/><br/>Speculative reporting on OpenAI&apos;s fundraising challenges.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>Dev behind unofficial GTA 6 PC port allegedly arrested over Claude AI exploit</title>
-      <link>https://www.dexerto.com/gta/dev-behind-unofficial-gta-6-pc-port-allegedly-arrested-over-600000-claude-ai-exploit-3433669/</link>
-      <guid isPermaLink="true">https://www.dexerto.com/gta/dev-behind-unofficial-gta-6-pc-port-allegedly-arrested-over-600000-claude-ai-exploit-3433669/</guid>
-      <pubDate>Thu, 03 Dec 2026 14:56:10 +0000</pubDate>
-      <category>Major Releases &amp; Announcements</category>
-      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 54/100<br/><b>Source:</b> Hacker News<br/><br/>Developer arrested for exploiting Claude API for GTA 6 PC port.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Tools &amp; Open Source<br/><b>Score:</b> 58/100<br/><b>Source:</b> Hacker News<br/><br/>Report claiming OpenAI faces capital raising difficulties based on market speculation.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>Amid reorganization, Automattic buys an AI design tool for WordPress</title>
@@ -118,6 +102,22 @@
       <pubDate>Thu, 03 Dec 2026 14:20:33 +0000</pubDate>
       <category>Tools &amp; Open Source</category>
       <description><![CDATA[<b>Category:</b> Tools &amp; Open Source<br/><b>Score:</b> 50/100<br/><b>Source:</b> TechCrunch AI<br/><br/>Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
+      <title>datasette-graphql 3.1a0</title>
+      <link>https://simonwillison.net/2026/Dec/3/datasette-graphql/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/3/datasette-graphql/</guid>
+      <pubDate>Thu, 03 Dec 2026 19:04:57 +0000</pubDate>
+      <category>Research &amp; Papers</category>
+      <description><![CDATA[<b>Category:</b> Research &amp; Papers<br/><b>Score:</b> 50/100<br/><b>Source:</b> Simon Willison<br/><br/>Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette GraphQL API endpoint plugin: GraphQL queries now run as the signed-in actor, so they work on instances and <br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
+      <title>datasette 1.0a47</title>
+      <link>https://simonwillison.net/2026/Dec/2/datasette/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/2/datasette/</guid>
+      <pubDate>Wed, 02 Dec 2026 20:09:05 +0000</pubDate>
+      <category>Research &amp; Papers</category>
+      <description><![CDATA[<b>Category:</b> Research &amp; Papers<br/><b>Score:</b> 50/100<br/><b>Source:</b> Simon Willison<br/><br/>Release: datasette 1.0a47 Several neat new features in today&apos;s Datasette alpha: Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
   </channel>
 </rss>
