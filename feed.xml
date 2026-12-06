@@ -5,15 +5,23 @@
     <link>https://kevin-cantwell.github.io/ai-digest/</link>
     <description>Curated AI news, updated hourly</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 19:03:24 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 01:28:17 +0000</lastBuildDate>
     <atom:link href="https://kevin-cantwell.github.io/ai-digest/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>Measuring model capabilities for pacing the frontier</title>
-      <link>https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</link>
-      <guid isPermaLink="true">https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</guid>
-      <pubDate>Fri, 04 Dec 2026 19:32:35 +0000</pubDate>
+      <title>Joint statement from Anthropic and OpenAI on recent advances in cryptography</title>
+      <link>https://www.anthropic.com/news/joint-statement-cryptography</link>
+      <guid isPermaLink="true">https://www.anthropic.com/news/joint-statement-cryptography</guid>
+      <pubDate>Sat, 05 Dec 2026 17:22:31 +0000</pubDate>
       <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 88/100<br/><b>Source:</b> Hacker News<br/><br/>Anthropic publishes research on measuring AI model capabilities to inform safe development pacing.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 86/100<br/><b>Source:</b> Hacker News<br/><br/>Anthropic and OpenAI issue joint statement on recent advances in cryptography.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
+      <title>Joint statement from OpenAI and Anthropic on recent advances in cryptography</title>
+      <link>https://openai.com/index/joint-statement-recent-advances-cryptography/</link>
+      <guid isPermaLink="true">https://openai.com/index/joint-statement-recent-advances-cryptography/</guid>
+      <pubDate>Sat, 05 Dec 2026 17:24:50 +0000</pubDate>
+      <category>Industry News</category>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 82/100<br/><b>Source:</b> Hacker News<br/><br/>OpenAI and Anthropic issue joint statement on recent cryptographic advances.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>Mistral Vibe: The coding agent for chonky codebases</title>
@@ -21,7 +29,7 @@
       <guid isPermaLink="true">https://mistral.ai/products/vibe/</guid>
       <pubDate>Sat, 05 Dec 2026 15:38:36 +0000</pubDate>
       <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 82/100<br/><b>Source:</b> Hacker News<br/><br/>Mistral releases Vibe, a coding agent designed for handling large codebases.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 82/100<br/><b>Source:</b> Hacker News<br/><br/>Mistral releases Vibe, a coding agent designed to handle large codebases.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>OpenAI mcpfs: MCP Filesystem Tools</title>
@@ -29,15 +37,7 @@
       <guid isPermaLink="true">https://github.com/openai/mcpfs</guid>
       <pubDate>Sat, 05 Dec 2026 13:06:08 +0000</pubDate>
       <category>Developer Tools &amp; Agentic AI</category>
-      <description><![CDATA[<b>Category:</b> Developer Tools &amp; Agentic AI<br/><b>Score:</b> 82/100<br/><b>Source:</b> Hacker News<br/><br/>OpenAI releases MCP Filesystem Tools for model context protocol integration.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>Sierra completes 3 months of work in 2 days with Codex</title>
-      <link>https://openai.com/business/customer-stories/sierra-internal-ai-codex</link>
-      <guid isPermaLink="true">https://openai.com/business/customer-stories/sierra-internal-ai-codex</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Developer Tools &amp; Agentic AI</category>
-      <description><![CDATA[<b>Category:</b> Developer Tools &amp; Agentic AI<br/><b>Score:</b> 76/100<br/><b>Source:</b> OpenAI Blog<br/><br/>OpenAI customer case study claims AI code tools accelerated company project completion.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Developer Tools &amp; Agentic AI<br/><b>Score:</b> 82/100<br/><b>Source:</b> Hacker News<br/><br/>OpenAI releases mcpfs, a Model Context Protocol filesystem tool implementation.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>OpenAI is restricting its independent evaluators, Apollo Research exec says</title>
@@ -45,55 +45,31 @@
       <guid isPermaLink="true">https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/</guid>
       <pubDate>Fri, 04 Dec 2026 21:02:42 +0000</pubDate>
       <category>Research &amp; Papers</category>
-      <description><![CDATA[<b>Category:</b> Research &amp; Papers<br/><b>Score:</b> 76/100<br/><b>Source:</b> TechCrunch AI<br/><br/>Report alleges OpenAI is restricting access for independent AI safety evaluators.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Research &amp; Papers<br/><b>Score:</b> 76/100<br/><b>Source:</b> TechCrunch AI<br/><br/>Apollo Research executive claims OpenAI is restricting its independent evaluators.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
-      <title>Make Me a Million-Bench: a benchmark where AIs build companies in the real world</title>
-      <link>https://andonlabs.com/evals/mmm-bench</link>
-      <guid isPermaLink="true">https://andonlabs.com/evals/mmm-bench</guid>
-      <pubDate>Sat, 05 Dec 2026 01:02:50 +0000</pubDate>
-      <category>Research &amp; Papers</category>
-      <description><![CDATA[<b>Category:</b> Research &amp; Papers<br/><b>Score:</b> 70/100<br/><b>Source:</b> Hacker News<br/><br/>New benchmark for evaluating AI agents on real-world business-building tasks.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.</title>
-      <link>https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/</link>
-      <guid isPermaLink="true">https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/</guid>
-      <pubDate>Sat, 05 Dec 2026 02:53:58 +0000</pubDate>
-      <category>Research &amp; Papers</category>
-      <description><![CDATA[<b>Category:</b> Research &amp; Papers<br/><b>Score:</b> 68/100<br/><b>Source:</b> Latent Space<br/><br/>Anthropic joins OpenAI and others in publicly disclosing pretraining curves.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>C64 3D first person game written in assembly by an LLM</title>
-      <link>https://github.com/needlestack/lest-c64</link>
-      <guid isPermaLink="true">https://github.com/needlestack/lest-c64</guid>
-      <pubDate>Fri, 04 Dec 2026 19:33:25 +0000</pubDate>
+      <title>OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]</title>
+      <link>https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf</link>
+      <guid isPermaLink="true">https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf</guid>
+      <pubDate>Sat, 05 Dec 2026 01:56:13 +0000</pubDate>
       <category>Tools &amp; Open Source</category>
-      <description><![CDATA[<b>Category:</b> Tools &amp; Open Source<br/><b>Score:</b> 64/100<br/><b>Source:</b> Hacker News<br/><br/>LLM generated a 3D first-person game in Commodore 64 assembly language.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Tools &amp; Open Source<br/><b>Score:</b> 70/100<br/><b>Source:</b> Hacker News<br/><br/>OpenAI publishes research on exotic four-spheres using Khovanov homology techniques.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
-      <title>Expanding AI access for California’s public servants</title>
-      <link>https://openai.com/index/expanding-ai-access-california-government</link>
-      <guid isPermaLink="true">https://openai.com/index/expanding-ai-access-california-government</guid>
-      <pubDate>Fri, 04 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 60/100<br/><b>Source:</b> OpenAI Blog<br/><br/>OpenAI announces AI access expansion for California government agencies.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>Show HN: AI tools that run in browser via WebGPU with no uploads</title>
-      <link>https://offlaneai.com/</link>
-      <guid isPermaLink="true">https://offlaneai.com/</guid>
-      <pubDate>Fri, 04 Dec 2026 20:58:12 +0000</pubDate>
+      <title>Drop the FFN – A Column Attention Transformer for TinyStories</title>
+      <link>https://github.com/jiaminres/drop-the-ffn</link>
+      <guid isPermaLink="true">https://github.com/jiaminres/drop-the-ffn</guid>
+      <pubDate>Sat, 05 Dec 2026 12:25:26 +0000</pubDate>
       <category>Tools &amp; Open Source</category>
-      <description><![CDATA[<b>Category:</b> Tools &amp; Open Source<br/><b>Score:</b> 56/100<br/><b>Source:</b> Hacker News<br/><br/>Browser-based AI tools using WebGPU for private local inference.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Tools &amp; Open Source<br/><b>Score:</b> 68/100<br/><b>Source:</b> Hacker News<br/><br/>Research proposes removing feed-forward networks from column attention transformers for TinyStories.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
-      <title>YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts</title>
-      <link>https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/</guid>
-      <pubDate>Sat, 05 Dec 2026 18:51:03 +0000</pubDate>
-      <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 56/100<br/><b>Source:</b> TechCrunch AI<br/><br/>YouTube policy restricts monetization for fully AI-generated music tracks.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <title>Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)</title>
+      <link>https://simonwillison.net/2026/Dec/5/datasette-agent/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/5/datasette-agent/</guid>
+      <pubDate>Sat, 05 Dec 2026 23:57:34 +0000</pubDate>
+      <category>Research &amp; Papers</category>
+      <description><![CDATA[<b>Category:</b> Research &amp; Papers<br/><b>Score:</b> 68/100<br/><b>Source:</b> Simon Willison<br/><br/>Simon Willison documents Datasette Agent, an AI assistant for SQLite data analysis.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment</title>
@@ -101,15 +77,39 @@
       <guid isPermaLink="true">https://journals.sagepub.com/doi/10.1177/10949968261487442</guid>
       <pubDate>Sat, 05 Dec 2026 14:23:49 +0000</pubDate>
       <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 54/100<br/><b>Source:</b> Hacker News<br/><br/>Academic research on AI-driven scams and consumer vulnerability.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 64/100<br/><b>Source:</b> Hacker News<br/><br/>Academic research examines AI-driven scam economy and consumer vulnerability.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
-      <title>Deep Dive on Grok Bot 1.0 — Lauren Tan &amp; Matt Palmer, SpaceXSI</title>
-      <link>https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/</link>
-      <guid isPermaLink="true">https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/</guid>
-      <pubDate>Fri, 04 Dec 2026 04:16:07 +0000</pubDate>
+      <title>OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’</title>
+      <link>https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/</guid>
+      <pubDate>Sat, 05 Dec 2026 20:22:40 +0000</pubDate>
       <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 54/100<br/><b>Source:</b> Latent Space<br/><br/>Interview on Grok Bot development and capabilities.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 62/100<br/><b>Source:</b> TechCrunch AI<br/><br/>OpenAI and Anthropic state newfound cryptographic vulnerabilities pose no immediate threat.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
+      <title>YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts</title>
+      <link>https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/</guid>
+      <pubDate>Sat, 05 Dec 2026 18:51:03 +0000</pubDate>
+      <category>Industry News</category>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 62/100<br/><b>Source:</b> TechCrunch AI<br/><br/>YouTube announces policy to restrict subscription payouts for fully AI-generated music tracks.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
+      <title>[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.</title>
+      <link>https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/</link>
+      <guid isPermaLink="true">https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/</guid>
+      <pubDate>Sat, 05 Dec 2026 02:53:58 +0000</pubDate>
+      <category>Research &amp; Papers</category>
+      <description><![CDATA[<b>Category:</b> Research &amp; Papers<br/><b>Score:</b> 62/100<br/><b>Source:</b> Latent Space<br/><br/>Anthropic joins OpenAI and MAI in publishing pretraining curve data.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
+      <title>All-Attention Transformer</title>
+      <link>https://arxiv.org/abs/1907.01470</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/1907.01470</guid>
+      <pubDate>Sat, 05 Dec 2026 20:52:00 +0000</pubDate>
+      <category>Research &amp; Papers</category>
+      <description><![CDATA[<b>Category:</b> Research &amp; Papers<br/><b>Score:</b> 56/100<br/><b>Source:</b> Hacker News<br/><br/>ArXiv paper on all-attention transformer architecture from 2019.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)</title>
@@ -117,23 +117,15 @@
       <guid isPermaLink="true">https://simonwillison.net/2026/Dec/4/datasette-lite/</guid>
       <pubDate>Fri, 04 Dec 2026 23:34:10 +0000</pubDate>
       <category>Research &amp; Papers</category>
-      <description><![CDATA[<b>Category:</b> Research &amp; Papers<br/><b>Score:</b> 50/100<br/><b>Source:</b> Simon Willison<br/><br/>Technical post on running Datasette in WebAssembly via Lite version.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Research &amp; Papers<br/><b>Score:</b> 56/100<br/><b>Source:</b> Simon Willison<br/><br/>Simon Willison documents Datasette Lite, a WebAssembly implementation of Datasette.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
-      <title>datasette-graphql 3.1a0</title>
-      <link>https://simonwillison.net/2026/Dec/3/datasette-graphql/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/3/datasette-graphql/</guid>
-      <pubDate>Thu, 03 Dec 2026 19:04:57 +0000</pubDate>
+      <title>datasette-llm 0.2a0</title>
+      <link>https://simonwillison.net/2026/Dec/5/datasette-llm/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/5/datasette-llm/</guid>
+      <pubDate>Sat, 05 Dec 2026 23:12:52 +0000</pubDate>
       <category>Research &amp; Papers</category>
-      <description><![CDATA[<b>Category:</b> Research &amp; Papers<br/><b>Score:</b> 50/100<br/><b>Source:</b> Simon Willison<br/><br/>Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette GraphQL API endpoint plugin: GraphQL queries now run as the signed-in actor, so they work on instances and <br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>Creating tables and data entry in Datasette (Datasette Advent Day 3)</title>
-      <link>https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/</guid>
-      <pubDate>Thu, 03 Dec 2026 23:59:21 +0000</pubDate>
-      <category>Research &amp; Papers</category>
-      <description><![CDATA[<b>Category:</b> Research &amp; Papers<br/><b>Score:</b> 44/100<br/><b>Source:</b> Simon Willison<br/><br/>Tutorial on data entry features in Datasette.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Research &amp; Papers<br/><b>Score:</b> 50/100<br/><b>Source:</b> Simon Willison<br/><br/>Release announcement for datasette-llm 0.2a0, a tool integrating LLMs with Datasette.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
   </channel>
 </rss>
