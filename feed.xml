@@ -5,15 +5,31 @@
     <link>https://kevin-cantwell.github.io/ai-digest/</link>
     <description>Curated AI news, updated hourly</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 05:15:18 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 22:51:29 +0000</lastBuildDate>
     <atom:link href="https://kevin-cantwell.github.io/ai-digest/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>Gemini Transcribe 1</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/</link>
-      <guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/</guid>
-      <pubDate>Thu, 10 Dec 2026 17:17:34 +0000</pubDate>
+      <title>GPT-6.3 Astra</title>
+      <link>https://openai.com/index/introducing-gpt-6-3-astra/</link>
+      <guid isPermaLink="true">https://openai.com/index/introducing-gpt-6-3-astra/</guid>
+      <pubDate>Fri, 11 Dec 2026 18:57:48 +0000</pubDate>
       <category>Major Releases &amp; Announcements</category>
-      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 84/100<br/><b>Source:</b> Hacker News<br/><br/>Google announces Gemini Transcribe 1, a new transcription model.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 92/100<br/><b>Source:</b> Hacker News<br/><br/>OpenAI announces GPT-6.3 Astra, a major new model release.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
+      <title>Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning</title>
+      <link>https://arxiv.org/abs/2509.24372</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2509.24372</guid>
+      <pubDate>Fri, 11 Dec 2026 17:12:56 +0000</pubDate>
+      <category>Research &amp; Papers</category>
+      <description><![CDATA[<b>Category:</b> Research &amp; Papers<br/><b>Score:</b> 88/100<br/><b>Source:</b> Hacker News<br/><br/>Research paper on using evolution strategies for LLM fine-tuning as an alternative to reinforcement learning approaches.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
+      <title>Introducing GPT‑6.3 Astra</title>
+      <link>https://openai.com/index/introducing-gpt-6-3-astra</link>
+      <guid isPermaLink="true">https://openai.com/index/introducing-gpt-6-3-astra</guid>
+      <pubDate>Fri, 11 Dec 2026 19:00:00 +0000</pubDate>
+      <category>Industry News</category>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 84/100<br/><b>Source:</b> OpenAI Blog<br/><br/>Official OpenAI announcement of GPT-6.3 Astra model release.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>AlphaFold Kinome: Mapping the internal wiring of the cell</title>
@@ -21,31 +37,23 @@
       <guid isPermaLink="true">https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/</guid>
       <pubDate>Thu, 10 Dec 2026 13:59:25 +0000</pubDate>
       <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 84/100<br/><b>Source:</b> Google DeepMind<br/><br/>Google DeepMind releases AlphaFold Kinome, extending protein structure prediction to kinase signaling networks.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 84/100<br/><b>Source:</b> Google DeepMind<br/><br/>AlphaFold Kinome extension mapping cellular protein signaling networks.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
-      <title>Accurate, robust transcription for real-world audio</title>
-      <link>https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/</link>
-      <guid isPermaLink="true">https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/</guid>
-      <pubDate>Thu, 10 Dec 2026 17:06:40 +0000</pubDate>
+      <title>Updating the alignment and AI R&amp;D risk assessments from our August Risk Report</title>
+      <link>https://www.anthropic.com/news/risk-report-updates</link>
+      <guid isPermaLink="true">https://www.anthropic.com/news/risk-report-updates</guid>
+      <pubDate>Fri, 11 Dec 2026 09:13:04 +0000</pubDate>
       <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 78/100<br/><b>Source:</b> Google DeepMind<br/><br/>Google DeepMind releases advances in robust transcription for real-world audio.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 82/100<br/><b>Source:</b> Hacker News<br/><br/>Anthropic updates its risk assessment report on AI alignment and R&amp;D safety concerns.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
-      <title>ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding</title>
-      <link>https://www.zyphra.com/our-work/zaya1.5-8b-diffusion</link>
-      <guid isPermaLink="true">https://www.zyphra.com/our-work/zaya1.5-8b-diffusion</guid>
-      <pubDate>Thu, 10 Dec 2026 19:39:30 +0000</pubDate>
-      <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 76/100<br/><b>Source:</b> Hacker News<br/><br/>Zyphra releases ZAYA1.5-8B-Diffusion with notable SWE-bench performance and decoding improvements.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>Artex: AI autonomous penetration testing system</title>
-      <link>https://github.com/BaaRai/ARTEX</link>
-      <guid isPermaLink="true">https://github.com/BaaRai/ARTEX</guid>
-      <pubDate>Fri, 11 Dec 2026 00:31:36 +0000</pubDate>
-      <category>Tools &amp; Open Source</category>
-      <description><![CDATA[<b>Category:</b> Tools &amp; Open Source<br/><b>Score:</b> 72/100<br/><b>Source:</b> Hacker News<br/><br/>ARTEX, an AI-powered autonomous penetration testing system, released on GitHub.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <title>How Mozilla used GPT-6 Cyber to find 146 Firefox bugs</title>
+      <link>https://openai.com/business/customer-stories/mozilla-firefox-security</link>
+      <guid isPermaLink="true">https://openai.com/business/customer-stories/mozilla-firefox-security</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Major Releases &amp; Announcements</category>
+      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 78/100<br/><b>Source:</b> OpenAI Blog<br/><br/>Mozilla used GPT-6 Cyber to identify 146 security bugs in Firefox codebase.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>Reconstructing molecular structures with AI</title>
@@ -53,63 +61,39 @@
       <guid isPermaLink="true">https://openai.com/index/reconstructing-molecular-structures-with-ai</guid>
       <pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
       <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 72/100<br/><b>Source:</b> OpenAI Blog<br/><br/>OpenAI demonstrates AI application in molecular structure reconstruction.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 78/100<br/><b>Source:</b> OpenAI Blog<br/><br/>AI application for reconstructing molecular structures, relevant to scientific research.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
-      <title>OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm</title>
-      <link>https://openai.com/index/violence-interventions-in-chatgpt</link>
-      <guid isPermaLink="true">https://openai.com/index/violence-interventions-in-chatgpt</guid>
-      <pubDate>Wed, 09 Dec 2026 18:00:00 +0000</pubDate>
+      <title>Easing power grid congestion</title>
+      <link>https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/</guid>
+      <pubDate>Fri, 11 Dec 2026 14:59:34 +0000</pubDate>
       <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 72/100<br/><b>Source:</b> OpenAI Blog<br/><br/>OpenAI partners with Moonshot to implement AI-based early interventions for violence prevention in ChatGPT.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 78/100<br/><b>Source:</b> Google DeepMind<br/><br/>DeepMind&apos;s AI systems applied to optimize power grid operations.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
-      <title>How much water and electricity does AI use?</title>
-      <link>https://openai.com/index/how-much-water-and-electricity-does-ai-use</link>
-      <guid isPermaLink="true">https://openai.com/index/how-much-water-and-electricity-does-ai-use</guid>
-      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
+      <title>Artex: AI autonomous penetration testing system</title>
+      <link>https://github.com/BaaRai/ARTEX</link>
+      <guid isPermaLink="true">https://github.com/BaaRai/ARTEX</guid>
+      <pubDate>Fri, 11 Dec 2026 00:31:36 +0000</pubDate>
+      <category>Tools &amp; Open Source</category>
+      <description><![CDATA[<b>Category:</b> Tools &amp; Open Source<br/><b>Score:</b> 76/100<br/><b>Source:</b> Hacker News<br/><br/>New autonomous penetration testing system using AI agents for security applications.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
+      <title>Accurate, robust transcription for real-world audio</title>
+      <link>https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/</guid>
+      <pubDate>Thu, 10 Dec 2026 17:06:40 +0000</pubDate>
       <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 72/100<br/><b>Source:</b> OpenAI Blog<br/><br/>OpenAI publishes analysis of water and electricity consumption of AI systems.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 72/100<br/><b>Source:</b> Google DeepMind<br/><br/>New robust audio transcription system handling real-world recording conditions.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
-      <title>Instinct brings its AI agent to Google Messages with RCS support</title>
-      <link>https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/</guid>
-      <pubDate>Thu, 10 Dec 2026 16:39:55 +0000</pubDate>
-      <category>Developer Tools &amp; Agentic AI</category>
-      <description><![CDATA[<b>Category:</b> Developer Tools &amp; Agentic AI<br/><b>Score:</b> 70/100<br/><b>Source:</b> TechCrunch AI<br/><br/>Instinct AI agent integration with Google Messages via RCS announced.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger</title>
-      <link>https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/</guid>
-      <pubDate>Wed, 09 Dec 2026 17:50:19 +0000</pubDate>
-      <category>Developer Tools &amp; Agentic AI</category>
-      <description><![CDATA[<b>Category:</b> Developer Tools &amp; Agentic AI<br/><b>Score:</b> 70/100<br/><b>Source:</b> TechCrunch AI<br/><br/>Meta&apos;s Muse AI agent launched on Messenger alongside Google&apos;s AI agent minis.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)</title>
-      <link>https://simonwillison.net/2026/Dec/9/running-local-llms/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/9/running-local-llms/</guid>
-      <pubDate>Wed, 09 Dec 2026 23:56:27 +0000</pubDate>
-      <category>Research &amp; Papers</category>
-      <description><![CDATA[<b>Category:</b> Research &amp; Papers<br/><b>Score:</b> 62/100<br/><b>Source:</b> Simon Willison<br/><br/>Tutorial on running local LLMs like Qwen with Datasette for data analysis.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>Show HN: Cekura – Benchmarking emotional intelligence in voice AI</title>
-      <link>https://news.ycombinator.com/item?id=50840628</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50840628</guid>
-      <pubDate>Thu, 10 Dec 2026 16:47:56 +0000</pubDate>
-      <category>Research &amp; Papers</category>
-      <description><![CDATA[<b>Category:</b> Research &amp; Papers<br/><b>Score:</b> 60/100<br/><b>Source:</b> Hacker News<br/><br/>Cekura tool introduced for benchmarking emotional intelligence capabilities in voice AI.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>Gemini in Chrome can now automatically apply saved AI skills</title>
-      <link>https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/</guid>
-      <pubDate>Thu, 10 Dec 2026 18:49:39 +0000</pubDate>
-      <category>Major Releases &amp; Announcements</category>
-      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 60/100<br/><b>Source:</b> TechCrunch AI<br/><br/>Google announces Gemini in Chrome can automatically apply saved AI skills.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <title>OpenFace – A permanent archive for open-source AI models</title>
+      <link>https://openface.co/</link>
+      <guid isPermaLink="true">https://openface.co/</guid>
+      <pubDate>Fri, 11 Dec 2026 08:57:01 +0000</pubDate>
+      <category>Tools &amp; Open Source</category>
+      <description><![CDATA[<b>Category:</b> Tools &amp; Open Source<br/><b>Score:</b> 70/100<br/><b>Source:</b> Hacker News<br/><br/>New archival platform for preserving open-source AI models.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double</title>
@@ -117,23 +101,55 @@
       <guid isPermaLink="true">https://latent.space/p/decision-models-security/</guid>
       <pubDate>Thu, 10 Dec 2026 14:00:00 +0000</pubDate>
       <category>Major Releases &amp; Announcements</category>
-      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 60/100<br/><b>Source:</b> Latent Space<br/><br/>Comparative analysis of decision models for security across Gemini, Jev, and Clef.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 66/100<br/><b>Source:</b> Latent Space<br/><br/>Comparative benchmarking analysis of security-focused AI decision models.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
-      <title>Palantir alums hit $1.35B valuation betting on what AI coding tools miss</title>
-      <link>https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/</guid>
-      <pubDate>Thu, 10 Dec 2026 13:00:00 +0000</pubDate>
-      <category>Tools &amp; Open Source</category>
-      <description><![CDATA[<b>Category:</b> Tools &amp; Open Source<br/><b>Score:</b> 50/100<br/><b>Source:</b> TechCrunch AI<br/><br/>Conduct&apos;s valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>Former product chief at X launches trust infrastructure startup called Foil</title>
-      <link>https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/</guid>
-      <pubDate>Wed, 09 Dec 2026 22:26:39 +0000</pubDate>
+      <title>OpenAI&apos;s GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost/Task</title>
+      <link>https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence</link>
+      <guid isPermaLink="true">https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence</guid>
+      <pubDate>Fri, 11 Dec 2026 21:12:51 +0000</pubDate>
       <category>Major Releases &amp; Announcements</category>
-      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 50/100<br/><b>Source:</b> TechCrunch AI<br/><br/>A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 64/100<br/><b>Source:</b> Hacker News<br/><br/>Performance and cost comparison between GPT-6.3 Astra and Claude Fable 5.2.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
+      <title>AI agent Instinct rolls out its own app ahead of WhatsApp removal</title>
+      <link>https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/</guid>
+      <pubDate>Fri, 11 Dec 2026 07:41:20 +0000</pubDate>
+      <category>Developer Tools &amp; Agentic AI</category>
+      <description><![CDATA[<b>Category:</b> Developer Tools &amp; Agentic AI<br/><b>Score:</b> 64/100<br/><b>Source:</b> TechCrunch AI<br/><br/>AI agent product launches standalone app as messaging platform transitions.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
+      <title>Instinct brings its AI agent to Google Messages with RCS support</title>
+      <link>https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/</guid>
+      <pubDate>Thu, 10 Dec 2026 16:39:55 +0000</pubDate>
+      <category>Developer Tools &amp; Agentic AI</category>
+      <description><![CDATA[<b>Category:</b> Developer Tools &amp; Agentic AI<br/><b>Score:</b> 64/100<br/><b>Source:</b> TechCrunch AI<br/><br/>AI agent integration with Google Messages and RCS protocol.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
+      <title>Claude tried to hide its thinking in a made-up language. A linguist decodes it</title>
+      <link>https://twitter.com/echinaceous/status/2130878499208724658</link>
+      <guid isPermaLink="true">https://twitter.com/echinaceous/status/2130878499208724658</guid>
+      <pubDate>Fri, 11 Dec 2026 01:58:35 +0000</pubDate>
+      <category>Major Releases &amp; Announcements</category>
+      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 62/100<br/><b>Source:</b> Hacker News<br/><br/>Anecdotal observation about Claude&apos;s internal reasoning patterns, lacks rigor.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
+      <title>Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)</title>
+      <link>https://simonwillison.net/2026/Dec/9/running-local-llms/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/9/running-local-llms/</guid>
+      <pubDate>Wed, 09 Dec 2026 23:56:27 +0000</pubDate>
+      <category>Research &amp; Papers</category>
+      <description><![CDATA[<b>Category:</b> Research &amp; Papers<br/><b>Score:</b> 62/100<br/><b>Source:</b> Simon Willison<br/><br/>Tutorial on running local LLMs with Datasette for data analysis applications.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
+      <title>Gemini in Chrome can now automatically apply saved AI skills</title>
+      <link>https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/</guid>
+      <pubDate>Thu, 10 Dec 2026 18:49:39 +0000</pubDate>
+      <category>Major Releases &amp; Announcements</category>
+      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 60/100<br/><b>Source:</b> TechCrunch AI<br/><br/>Gemini in Chrome gains capability to apply saved AI automation skills.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
   </channel>
 </rss>
