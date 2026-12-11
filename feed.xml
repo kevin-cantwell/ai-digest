@@ -5,79 +5,55 @@
     <link>https://kevin-cantwell.github.io/ai-digest/</link>
     <description>Curated AI news, updated hourly</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 11:01:23 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 05:15:18 +0000</lastBuildDate>
     <atom:link href="https://kevin-cantwell.github.io/ai-digest/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>Meta&apos;s Universal Brain Model: one encoder for five brain devices, 113k hours</title>
-      <link>https://github.com/facebookresearch/universal-brain</link>
-      <guid isPermaLink="true">https://github.com/facebookresearch/universal-brain</guid>
-      <pubDate>Thu, 10 Dec 2026 02:39:35 +0000</pubDate>
+      <title>Gemini Transcribe 1</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/</link>
+      <guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/</guid>
+      <pubDate>Thu, 10 Dec 2026 17:17:34 +0000</pubDate>
+      <category>Major Releases &amp; Announcements</category>
+      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 84/100<br/><b>Source:</b> Hacker News<br/><br/>Google announces Gemini Transcribe 1, a new transcription model.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
+      <title>AlphaFold Kinome: Mapping the internal wiring of the cell</title>
+      <link>https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/</guid>
+      <pubDate>Thu, 10 Dec 2026 13:59:25 +0000</pubDate>
+      <category>Industry News</category>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 84/100<br/><b>Source:</b> Google DeepMind<br/><br/>Google DeepMind releases AlphaFold Kinome, extending protein structure prediction to kinase signaling networks.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
+      <title>Accurate, robust transcription for real-world audio</title>
+      <link>https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/</guid>
+      <pubDate>Thu, 10 Dec 2026 17:06:40 +0000</pubDate>
+      <category>Industry News</category>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 78/100<br/><b>Source:</b> Google DeepMind<br/><br/>Google DeepMind releases advances in robust transcription for real-world audio.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
+      <title>ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding</title>
+      <link>https://www.zyphra.com/our-work/zaya1.5-8b-diffusion</link>
+      <guid isPermaLink="true">https://www.zyphra.com/our-work/zaya1.5-8b-diffusion</guid>
+      <pubDate>Thu, 10 Dec 2026 19:39:30 +0000</pubDate>
+      <category>Industry News</category>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 76/100<br/><b>Source:</b> Hacker News<br/><br/>Zyphra releases ZAYA1.5-8B-Diffusion with notable SWE-bench performance and decoding improvements.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
+      <title>Artex: AI autonomous penetration testing system</title>
+      <link>https://github.com/BaaRai/ARTEX</link>
+      <guid isPermaLink="true">https://github.com/BaaRai/ARTEX</guid>
+      <pubDate>Fri, 11 Dec 2026 00:31:36 +0000</pubDate>
       <category>Tools &amp; Open Source</category>
-      <description><![CDATA[<b>Category:</b> Tools &amp; Open Source<br/><b>Score:</b> 88/100<br/><b>Source:</b> Hacker News<br/><br/>Meta releases Universal Brain Model, a unified encoder trained on 113k hours of neural data for five different brain-computer interface devices.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Tools &amp; Open Source<br/><b>Score:</b> 72/100<br/><b>Source:</b> Hacker News<br/><br/>ARTEX, an AI-powered autonomous penetration testing system, released on GitHub.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
-      <title>Theta – A foundation model trained on neural network weights directly</title>
-      <link>https://weightspacelabs.ai/theta/</link>
-      <guid isPermaLink="true">https://weightspacelabs.ai/theta/</guid>
-      <pubDate>Wed, 09 Dec 2026 14:59:58 +0000</pubDate>
+      <title>Reconstructing molecular structures with AI</title>
+      <link>https://openai.com/index/reconstructing-molecular-structures-with-ai</link>
+      <guid isPermaLink="true">https://openai.com/index/reconstructing-molecular-structures-with-ai</guid>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
       <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 88/100<br/><b>Source:</b> Hacker News<br/><br/>Theta foundation model introduces novel approach of training directly on neural network weights rather than data.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>How much water and electricity does AI use?</title>
-      <link>https://openai.com/index/how-much-water-and-electricity-does-ai-use/</link>
-      <guid isPermaLink="true">https://openai.com/index/how-much-water-and-electricity-does-ai-use/</guid>
-      <pubDate>Wed, 09 Dec 2026 21:02:22 +0000</pubDate>
-      <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 86/100<br/><b>Source:</b> Hacker News<br/><br/>OpenAI publishes research on water and electricity consumption requirements for AI model training and deployment.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>Google AI Ultra plan in eligible coding agents</title>
-      <link>https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/</link>
-      <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/</guid>
-      <pubDate>Wed, 09 Dec 2026 22:38:06 +0000</pubDate>
-      <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 82/100<br/><b>Source:</b> Hacker News<br/><br/>Google announces AI Ultra plan with eligible coding agents for developers.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger</title>
-      <link>https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/</guid>
-      <pubDate>Wed, 09 Dec 2026 17:50:19 +0000</pubDate>
-      <category>Developer Tools &amp; Agentic AI</category>
-      <description><![CDATA[<b>Category:</b> Developer Tools &amp; Agentic AI<br/><b>Score:</b> 76/100<br/><b>Source:</b> TechCrunch AI<br/><br/>Google launches Gemini AI agent &apos;minis&apos; while Meta brings Muse agent to Messenger platform.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify</title>
-      <link>https://latent.space/p/apify/</link>
-      <guid isPermaLink="true">https://latent.space/p/apify/</guid>
-      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Developer Tools &amp; Agentic AI</category>
-      <description><![CDATA[<b>Category:</b> Developer Tools &amp; Agentic AI<br/><b>Score:</b> 76/100<br/><b>Source:</b> Latent Space<br/><br/>CEO interview discussing state and business applications of agentic AI systems in commerce.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>Anthropic announces Explore, a Claude artifacts app store</title>
-      <link>https://claude.com/resources/articles/explore-artifacts</link>
-      <guid isPermaLink="true">https://claude.com/resources/articles/explore-artifacts</guid>
-      <pubDate>Wed, 09 Dec 2026 21:50:25 +0000</pubDate>
-      <category>Major Releases &amp; Announcements</category>
-      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 74/100<br/><b>Source:</b> Hacker News<br/><br/>Anthropic launches Explore, an app store interface for discovering Claude-generated artifacts.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>Anthropic tries to block Claude from being used to crack security systems</title>
-      <link>https://www.bbc.com/news/articles/cmg46px4gee7o</link>
-      <guid isPermaLink="true">https://www.bbc.com/news/articles/cmg46px4gee7o</guid>
-      <pubDate>Wed, 09 Dec 2026 17:06:21 +0000</pubDate>
-      <category>Major Releases &amp; Announcements</category>
-      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 74/100<br/><b>Source:</b> Hacker News<br/><br/>Anthropic implements measures to prevent Claude from being used to bypass security systems.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>AI&apos;s water use is colossal – scientists are now revealing just how big</title>
-      <link>https://www.nature.com/articles/d41586-026-04017-8</link>
-      <guid isPermaLink="true">https://www.nature.com/articles/d41586-026-04017-8</guid>
-      <pubDate>Wed, 09 Dec 2026 16:43:20 +0000</pubDate>
-      <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 72/100<br/><b>Source:</b> Hacker News<br/><br/>Nature publishes research revealing scale of AI training water consumption requirements.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 72/100<br/><b>Source:</b> OpenAI Blog<br/><br/>OpenAI demonstrates AI application in molecular structure reconstruction.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm</title>
@@ -85,31 +61,31 @@
       <guid isPermaLink="true">https://openai.com/index/violence-interventions-in-chatgpt</guid>
       <pubDate>Wed, 09 Dec 2026 18:00:00 +0000</pubDate>
       <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 72/100<br/><b>Source:</b> OpenAI Blog<br/><br/>OpenAI and Moonshot partner to implement early intervention systems in ChatGPT to prevent violence-related harms.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 72/100<br/><b>Source:</b> OpenAI Blog<br/><br/>OpenAI partners with Moonshot to implement AI-based early interventions for violence prevention in ChatGPT.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
-      <title>How Mazda and OpenAI are rethinking automotive design with Astra</title>
-      <link>https://openai.com/index/mazda-openai-automotive-design-astra</link>
-      <guid isPermaLink="true">https://openai.com/index/mazda-openai-automotive-design-astra</guid>
-      <pubDate>Wed, 09 Dec 2026 16:00:00 +0000</pubDate>
+      <title>How much water and electricity does AI use?</title>
+      <link>https://openai.com/index/how-much-water-and-electricity-does-ai-use</link>
+      <guid isPermaLink="true">https://openai.com/index/how-much-water-and-electricity-does-ai-use</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
       <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 72/100<br/><b>Source:</b> OpenAI Blog<br/><br/>Mazda and OpenAI collaborate using Astra AI model for automotive design innovation.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 72/100<br/><b>Source:</b> OpenAI Blog<br/><br/>OpenAI publishes analysis of water and electricity consumption of AI systems.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
-      <title>Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges</title>
-      <link>https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges</link>
-      <guid isPermaLink="true">https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges</guid>
-      <pubDate>Wed, 09 Dec 2026 18:24:12 +0000</pubDate>
-      <category>Major Releases &amp; Announcements</category>
-      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 68/100<br/><b>Source:</b> Hacker News<br/><br/>UK AISI reports that Kimi K3.1 Pro performs comparably to Claude Mythos 5 on cybersecurity benchmarks.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <title>Instinct brings its AI agent to Google Messages with RCS support</title>
+      <link>https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/</guid>
+      <pubDate>Thu, 10 Dec 2026 16:39:55 +0000</pubDate>
+      <category>Developer Tools &amp; Agentic AI</category>
+      <description><![CDATA[<b>Category:</b> Developer Tools &amp; Agentic AI<br/><b>Score:</b> 70/100<br/><b>Source:</b> TechCrunch AI<br/><br/>Instinct AI agent integration with Google Messages via RCS announced.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
-      <title>Reflection Robotics’ new model aims to one-shot electronics manufacturing</title>
-      <link>https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/</guid>
-      <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
-      <category>Major Releases &amp; Announcements</category>
-      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 68/100<br/><b>Source:</b> TechCrunch AI<br/><br/>Reflection Robotics develops AI model enabling one-shot learning for electronics manufacturing tasks.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <title>As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger</title>
+      <link>https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/</guid>
+      <pubDate>Wed, 09 Dec 2026 17:50:19 +0000</pubDate>
+      <category>Developer Tools &amp; Agentic AI</category>
+      <description><![CDATA[<b>Category:</b> Developer Tools &amp; Agentic AI<br/><b>Score:</b> 70/100<br/><b>Source:</b> TechCrunch AI<br/><br/>Meta&apos;s Muse AI agent launched on Messenger alongside Google&apos;s AI agent minis.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)</title>
@@ -117,47 +93,39 @@
       <guid isPermaLink="true">https://simonwillison.net/2026/Dec/9/running-local-llms/</guid>
       <pubDate>Wed, 09 Dec 2026 23:56:27 +0000</pubDate>
       <category>Research &amp; Papers</category>
-      <description><![CDATA[<b>Category:</b> Research &amp; Papers<br/><b>Score:</b> 68/100<br/><b>Source:</b> Simon Willison<br/><br/>Tutorial on running local LLMs like Qwen integrated within Datasette for data analysis applications.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Research &amp; Papers<br/><b>Score:</b> 62/100<br/><b>Source:</b> Simon Willison<br/><br/>Tutorial on running local LLMs like Qwen with Datasette for data analysis.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
-      <title>Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work</title>
-      <link>https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/</guid>
-      <pubDate>Wed, 09 Dec 2026 14:30:00 +0000</pubDate>
+      <title>Show HN: Cekura – Benchmarking emotional intelligence in voice AI</title>
+      <link>https://news.ycombinator.com/item?id=50840628</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50840628</guid>
+      <pubDate>Thu, 10 Dec 2026 16:47:56 +0000</pubDate>
+      <category>Research &amp; Papers</category>
+      <description><![CDATA[<b>Category:</b> Research &amp; Papers<br/><b>Score:</b> 60/100<br/><b>Source:</b> Hacker News<br/><br/>Cekura tool introduced for benchmarking emotional intelligence capabilities in voice AI.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
+      <title>Gemini in Chrome can now automatically apply saved AI skills</title>
+      <link>https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/</guid>
+      <pubDate>Thu, 10 Dec 2026 18:49:39 +0000</pubDate>
       <category>Major Releases &amp; Announcements</category>
-      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 66/100<br/><b>Source:</b> TechCrunch AI<br/><br/>Google launches Gemini mini agents with specialized personalities designed for workplace productivity tasks.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 60/100<br/><b>Source:</b> TechCrunch AI<br/><br/>Google announces Gemini in Chrome can automatically apply saved AI skills.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
-      <title>AgentPhone raises $4.5M to give AI agents their own phone numbers</title>
-      <link>https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/</guid>
-      <pubDate>Wed, 09 Dec 2026 15:25:26 +0000</pubDate>
-      <category>Developer Tools &amp; Agentic AI</category>
-      <description><![CDATA[<b>Category:</b> Developer Tools &amp; Agentic AI<br/><b>Score:</b> 64/100<br/><b>Source:</b> TechCrunch AI<br/><br/>AgentPhone startup raises $4.5M to enable AI agents to operate with dedicated phone numbers.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <title>Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double</title>
+      <link>https://latent.space/p/decision-models-security/</link>
+      <guid isPermaLink="true">https://latent.space/p/decision-models-security/</guid>
+      <pubDate>Thu, 10 Dec 2026 14:00:00 +0000</pubDate>
+      <category>Major Releases &amp; Announcements</category>
+      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 60/100<br/><b>Source:</b> Latent Space<br/><br/>Comparative analysis of decision models for security across Gemini, Jev, and Clef.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
-      <title>Concept raises $18M to teach AI agents how to be good coworkers</title>
-      <link>https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/</guid>
-      <pubDate>Tue, 08 Dec 2026 20:32:13 +0000</pubDate>
-      <category>Developer Tools &amp; Agentic AI</category>
-      <description><![CDATA[<b>Category:</b> Developer Tools &amp; Agentic AI<br/><b>Score:</b> 64/100<br/><b>Source:</b> TechCrunch AI<br/><br/>Concept raises $18M funding for AI agent training focused on workplace collaboration capabilities.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>datasette-llama-server-mac 1.1.1a0</title>
-      <link>https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/</guid>
-      <pubDate>Wed, 09 Dec 2026 22:58:54 +0000</pubDate>
-      <category>Research &amp; Papers</category>
-      <description><![CDATA[<b>Category:</b> Research &amp; Papers<br/><b>Score:</b> 60/100<br/><b>Source:</b> Simon Willison<br/><br/>Release: datasette-llama-server-mac 1.1.1a0 A cheeky little plugin that bundles the latest complied macOS binary of llama-server from llama.cpp - I built this so I could include this uvx one-liner in <br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>datasette-llama-server 0.1a0</title>
-      <link>https://simonwillison.net/2026/Dec/9/datasette-llama-server/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/9/datasette-llama-server/</guid>
-      <pubDate>Wed, 09 Dec 2026 22:49:53 +0000</pubDate>
-      <category>Research &amp; Papers</category>
-      <description><![CDATA[<b>Category:</b> Research &amp; Papers<br/><b>Score:</b> 60/100<br/><b>Source:</b> Simon Willison<br/><br/>Release: datasette-llama-server 0.1a0 The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion an<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <title>Palantir alums hit $1.35B valuation betting on what AI coding tools miss</title>
+      <link>https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/</guid>
+      <pubDate>Thu, 10 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Tools &amp; Open Source</category>
+      <description><![CDATA[<b>Category:</b> Tools &amp; Open Source<br/><b>Score:</b> 50/100<br/><b>Source:</b> TechCrunch AI<br/><br/>Conduct&apos;s valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>Former product chief at X launches trust infrastructure startup called Foil</title>
