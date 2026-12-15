@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="refresh" content="300">
-  <title>AI Digest — 2026-12-14</title>
+  <title>AI Digest — 2026-12-15</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -246,7 +246,7 @@
   <div class="header-inner">
     <div class="logo">AI Digest<span class="logo-dot">.</span></div>
     <div class="header-meta">
-      <span class="header-date" id="header-date" data-utc="2026-12-14T09:19:45Z">Monday, December 14, 2026 — 09:19 UTC</span>
+      <span class="header-date" id="header-date" data-utc="2026-12-15T07:18:13Z">Tuesday, December 15, 2026 — 07:18 UTC</span>
       <script>
         (function() {
           var el = document.getElementById('header-date');
@@ -259,7 +259,7 @@
       <span class="header-updated" id="header-updated">Updated just now</span>
       <script>
         (function() {
-          var builtAt = new Date("2026-12-14T09:19:45Z");
+          var builtAt = new Date("2026-12-15T07:18:13Z");
           function updateAge() {
             var mins = Math.floor((Date.now() - builtAt.getTime()) / 60000);
             var el = document.getElementById('header-updated');
@@ -275,14 +275,16 @@
           setInterval(updateAge, 60000);
         })();
       </script>
-      <span class="header-count">13 stories</span>
+      <span class="header-count">20 stories</span>
     </div>
   </div>
 </header>
 
 <main>
   <div class="tldr-box">
-    <p class="tldr-text">A malicious campaign targeting AI agents is actively spreading, while security researchers have discovered that video games like Tetris can effectively disrupt AI cyberattacks. Meanwhile, OpenAI is experiencing a significant revenue slowdown, and former safety researchers from OpenAI and Anthropic are appealing to lawmakers for regulatory oversight of their previous employers.</p>
+    <p class="tldr-text"># Summary
+
+Multiple companies are advancing AI agent capabilities, with Brazil&#x27;s Nubank launching an MCP server for agents, Google releasing Gemini Agent to compete with existing agent platforms, and YC startup AgentJam enabling inter-agent communication across the web. Meanwhile, technical improvements in LLM efficiency and reasoning are being demonstrated through faster context resumption on consumer hardware and formal proof verification using Claude.</p>
   </div>
 
   
@@ -291,14 +293,50 @@
       <div class="cards">
       <div class="card">
         <div class="card-header">
-          <a class="card-title" href="https://www.air.security/blog-posts/ai-hulud" target="_blank" rel="noopener noreferrer">AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading</a>
+          <a class="card-title" href="https://nu-mcp.nubank.com.br/?lang=en" target="_blank" rel="noopener noreferrer">Brazil&#x27;s Nubank will provide an MCP server for AI agents</a>
         </div>
-        <p class="item-summary">Security researchers document a live malicious campaign targeting AI agents with novel attack vectors.</p>
+        <p class="item-summary">Nubank launches an MCP server enabling AI agents to integrate with the fintech platform&#x27;s services.</p>
         <div class="card-meta">
-          <a class="source" href="https://news.ycombinator.com/item?id=50879674" target="_blank" rel="noopener noreferrer">Hacker News</a>
-          <span class="upvotes">▲ 98  💬 64</span>
-          <span class="age">14h ago</span>
-          <span class="score-bar" title="Quality score: 80/100"><span class="bar-filled">████████</span><span class="bar-empty">░░</span> <span class="score-num">80</span></span>
+          <a class="source" href="https://news.ycombinator.com/item?id=50899739" target="_blank" rel="noopener noreferrer">Hacker News</a>
+          <span class="upvotes">▲ 35  💬 9</span>
+          <span class="age">5h ago</span>
+          <span class="score-bar" title="Quality score: 82/100"><span class="bar-filled">████████</span><span class="bar-empty">░░</span> <span class="score-num">82</span></span>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+          <a class="card-title" href="https://openai.com/business/customer-stories/mixi-codex" target="_blank" rel="noopener noreferrer">How teams across MIXI build software with Codex</a>
+        </div>
+        <p class="item-summary">Customer story about MIXI using OpenAI&#x27;s Codex for software development.</p>
+        <div class="card-meta">
+          <a class="source" href="https://openai.com/business/customer-stories/mixi-codex" target="_blank" rel="noopener noreferrer">OpenAI Blog</a>
+          
+          <span class="age">1d ago</span>
+          <span class="score-bar" title="Quality score: 70/100"><span class="bar-filled">███████</span><span class="bar-empty">░░░</span> <span class="score-num">70</span></span>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+          <a class="card-title" href="https://openai.com/business/customer-stories/coderabbit-design-production-codex" target="_blank" rel="noopener noreferrer">At CodeRabbit, a designer turns ideas into software with Codex</a>
+        </div>
+        <p class="item-summary">Customer story about CodeRabbit using Codex for design-to-software workflow.</p>
+        <div class="card-meta">
+          <a class="source" href="https://openai.com/business/customer-stories/coderabbit-design-production-codex" target="_blank" rel="noopener noreferrer">OpenAI Blog</a>
+          
+          <span class="age">1d ago</span>
+          <span class="score-bar" title="Quality score: 64/100"><span class="bar-filled">██████</span><span class="bar-empty">░░░░</span> <span class="score-num">64</span></span>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+          <a class="card-title" href="https://openai.com/business/customer-stories/ollive-ai-decisions-api" target="_blank" rel="noopener noreferrer">Ollive AI keeps agents in check with the Decisions API and Codex</a>
+        </div>
+        <p class="item-summary">Customer story about Ollive AI using OpenAI&#x27;s Decisions API and Codex.</p>
+        <div class="card-meta">
+          <a class="source" href="https://openai.com/business/customer-stories/ollive-ai-decisions-api" target="_blank" rel="noopener noreferrer">OpenAI Blog</a>
+          
+          <span class="age">1d ago</span>
+          <span class="score-bar" title="Quality score: 64/100"><span class="bar-filled">██████</span><span class="bar-empty">░░░░</span> <span class="score-num">64</span></span>
         </div>
       </div>
       </div>
@@ -308,25 +346,73 @@
       <div class="cards">
       <div class="card">
         <div class="card-header">
+          <a class="card-title" href="https://math.mit.edu/~drew/alpoge-anon-claude/index.html" target="_blank" rel="noopener noreferrer">Verification of the Alpöge–Anonymous–Claude Lean Proofs</a>
+        </div>
+        <p class="item-summary">Verification of mathematical proofs in Lean using Claude demonstrates AI capability in formal mathematics.</p>
+        <div class="card-meta">
+          <a class="source" href="https://news.ycombinator.com/item?id=50899093" target="_blank" rel="noopener noreferrer">Hacker News</a>
+          <span class="upvotes">▲ 90  💬 67</span>
+          <span class="age">7h ago</span>
+          <span class="score-bar" title="Quality score: 76/100"><span class="bar-filled">████████</span><span class="bar-empty">░░</span> <span class="score-num">76</span></span>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+          <a class="card-title" href="https://gemini.google/overview/agent/" target="_blank" rel="noopener noreferrer">Gemini Agent</a>
+        </div>
+        <p class="item-summary">Google announces Gemini Agent, a new AI agent product.</p>
+        <div class="card-meta">
+          <a class="source" href="https://news.ycombinator.com/item?id=50893169" target="_blank" rel="noopener noreferrer">Hacker News</a>
+          <span class="upvotes">▲ 500  💬 247</span>
+          <span class="age">14h ago</span>
+          <span class="score-bar" title="Quality score: 74/100"><span class="bar-filled">███████</span><span class="bar-empty">░░░</span> <span class="score-num">74</span></span>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+          <a class="card-title" href="https://news.ycombinator.com/item?id=50891739" target="_blank" rel="noopener noreferrer">Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web</a>
+        </div>
+        <p class="item-summary">AgentJam (YC W25) launches platform enabling inter-agent communication across the web.</p>
+        <div class="card-meta">
+          <a class="source" href="https://news.ycombinator.com/item?id=50891739" target="_blank" rel="noopener noreferrer">Hacker News</a>
+          <span class="upvotes">▲ 68  💬 38</span>
+          <span class="age">15h ago</span>
+          <span class="score-bar" title="Quality score: 72/100"><span class="bar-filled">███████</span><span class="bar-empty">░░░</span> <span class="score-num">72</span></span>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+          <a class="card-title" href="https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/" target="_blank" rel="noopener noreferrer">Google’s new Gemini agent takes on Muse and Instinct</a>
+        </div>
+        <p class="item-summary">Google&#x27;s new Gemini agent competes with Muse and Instinct AI products.</p>
+        <div class="card-meta">
+          <a class="source" href="https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/" target="_blank" rel="noopener noreferrer">TechCrunch AI</a>
+          
+          <span class="age">14h ago</span>
+          <span class="score-bar" title="Quality score: 72/100"><span class="bar-filled">███████</span><span class="bar-empty">░░░</span> <span class="score-num">72</span></span>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
           <a class="card-title" href="https://simonwillison.net/2026/Dec/13/astra-is-a-beast/" target="_blank" rel="noopener noreferrer">GPT-6.3 Astra is a beast at video creation and 3D modeling</a>
         </div>
-        <p class="item-summary">GPT-6.3 Astra shows significant improvements in video creation and 3D modeling capabilities.</p>
+        <p class="item-summary">Commentary on GPT-6.3 Astra&#x27;s capabilities in video creation and 3D modeling.</p>
         <div class="card-meta">
-          <a class="source" href="https://simonwillison.net/2026/Dec/13/astra-is-a-beast/" target="_blank" rel="noopener noreferrer">Simon Willison</a>
-          
-          <span class="age">11h ago</span>
-          <span class="score-bar" title="Quality score: 74/100"><span class="bar-filled">███████</span><span class="bar-empty">░░░</span> <span class="score-num">74</span></span>
+          <a class="source" href="https://news.ycombinator.com/item?id=50899404" target="_blank" rel="noopener noreferrer">Hacker News</a>
+          <span class="upvotes">▲ 472  💬 198</span>
+          <span class="age">6h ago</span>
+          <span class="score-bar" title="Quality score: 70/100"><span class="bar-filled">███████</span><span class="bar-empty">░░░</span> <span class="score-num">70</span></span>
         </div>
       </div>
       <div class="card">
         <div class="card-header">
           <a class="card-title" href="https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/" target="_blank" rel="noopener noreferrer">Claude users’ biggest request is AI safety</a>
         </div>
-        <p class="item-summary">Survey data shows Claude users prioritize AI safety features as their most requested capability.</p>
+        <p class="item-summary">Report on user feedback indicating AI safety as Claude users&#x27; top request.</p>
         <div class="card-meta">
           <a class="source" href="https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/" target="_blank" rel="noopener noreferrer">TechCrunch AI</a>
           
-          <span class="age">13h ago</span>
+          <span class="age">1d ago</span>
           <span class="score-bar" title="Quality score: 68/100"><span class="bar-filled">███████</span><span class="bar-empty">░░░</span> <span class="score-num">68</span></span>
         </div>
       </div>
@@ -339,48 +425,53 @@
         <div class="card-header">
           <a class="card-title" href="https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/" target="_blank" rel="noopener noreferrer">Researchers found that video games like Tetris can hinder AI cyberattacks</a>
         </div>
-        <p class="item-summary">Research demonstrates that video game tasks can degrade AI model performance in cyberattack scenarios.</p>
+        <p class="item-summary">Research shows video games like Tetris can mitigate AI-based cyberattacks.</p>
         <div class="card-meta">
           <a class="source" href="https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/" target="_blank" rel="noopener noreferrer">TechCrunch AI</a>
           
-          <span class="age">18h ago</span>
-          <span class="score-bar" title="Quality score: 68/100"><span class="bar-filled">███████</span><span class="bar-empty">░░░</span> <span class="score-num">68</span></span>
+          <span class="age">1d ago</span>
+          <span class="score-bar" title="Quality score: 62/100"><span class="bar-filled">██████</span><span class="bar-empty">░░░░</span> <span class="score-num">62</span></span>
         </div>
       </div>
       <div class="card">
         <div class="card-header">
           <a class="card-title" href="https://simonwillison.net/2026/Dec/13/shot-scraper-video/" target="_blank" rel="noopener noreferrer">shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)</a>
         </div>
-        <p class="item-summary">Shot-scraper tool adds video generation capabilities for documenting AI agent workflows.</p>
+        <p class="item-summary">Release of shot-scraper video tool for creating agent screen recordings.</p>
         <div class="card-meta">
           <a class="source" href="https://simonwillison.net/2026/Dec/13/shot-scraper-video/" target="_blank" rel="noopener noreferrer">Simon Willison</a>
           
-          <span class="age">9h ago</span>
-          <span class="score-bar" title="Quality score: 56/100"><span class="bar-filled">██████</span><span class="bar-empty">░░░░</span> <span class="score-num">56</span></span>
+          <span class="age">1d ago</span>
+          <span class="score-bar" title="Quality score: 62/100"><span class="bar-filled">██████</span><span class="bar-empty">░░░░</span> <span class="score-num">62</span></span>
         </div>
       </div>
       <div class="card">
         <div class="card-header">
-          <a class="card-title" href="https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/" target="_blank" rel="noopener noreferrer">Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)</a>
+          <a class="card-title" href="https://twitter.com/paulg/status/2132515722815316160" target="_blank" rel="noopener noreferrer">Wait till AI turns its attention to papers in the humanities and social sciences</a>
         </div>
-        <p class="item-summary">Datasette adds Bluesky authentication, tangentially mentioning Datasette but not substantively about AI.</p>
+        <p class="item-summary">Opinion piece on AI&#x27;s potential impact on humanities and social science research.</p>
         <div class="card-meta">
-          <a class="source" href="https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/" target="_blank" rel="noopener noreferrer">Simon Willison</a>
-          
-          <span class="age">1d ago</span>
-          <span class="score-bar" title="Quality score: 32/100"><span class="bar-filled">███</span><span class="bar-empty">░░░░░░░</span> <span class="score-num">32</span></span>
+          <a class="source" href="https://news.ycombinator.com/item?id=50894420" target="_blank" rel="noopener noreferrer">Hacker News</a>
+          <span class="upvotes">▲ 152  💬 196</span>
+          <span class="age">12h ago</span>
+          <span class="score-bar" title="Quality score: 46/100"><span class="bar-filled">█████</span><span class="bar-empty">░░░░░</span> <span class="score-num">46</span></span>
         </div>
       </div>
+      </div>
+    </section>
+    <section class="digest-section">
+      <h2 class="section-title" style="color: #d6a24a;">🔧 Tools &amp; Open Source</h2>
+      <div class="cards">
       <div class="card">
         <div class="card-header">
-          <a class="card-title" href="https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/" target="_blank" rel="noopener noreferrer">datasette-auth-atproto 0.1</a>
+          <a class="card-title" href="https://github.com/zach0028/oxil/blob/main/docs/ARCHITECTURE.md" target="_blank" rel="noopener noreferrer">OXIL: Cold-resuming 1M-token LLM context in 24s on a 64GB M1 Max</a>
         </div>
-        <p class="item-summary">Minor software library release for authentication; not substantively about AI technology development.</p>
+        <p class="item-summary">OXIL achieves rapid context resumption for 1M-token LLM inference on consumer hardware.</p>
         <div class="card-meta">
-          <a class="source" href="https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/" target="_blank" rel="noopener noreferrer">Simon Willison</a>
-          
-          <span class="age">1d ago</span>
-          <span class="score-bar" title="Quality score: 32/100"><span class="bar-filled">███</span><span class="bar-empty">░░░░░░░</span> <span class="score-num">32</span></span>
+          <a class="source" href="https://news.ycombinator.com/item?id=50890109" target="_blank" rel="noopener noreferrer">Hacker News</a>
+          <span class="upvotes">▲ 31  💬 1</span>
+          <span class="age">17h ago</span>
+          <span class="score-bar" title="Quality score: 74/100"><span class="bar-filled">███████</span><span class="bar-empty">░░░</span> <span class="score-num">74</span></span>
         </div>
       </div>
       </div>
@@ -390,74 +481,74 @@
       <div class="cards">
       <div class="card">
         <div class="card-header">
-          <a class="card-title" href="https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/" target="_blank" rel="noopener noreferrer">Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers</a>
+          <a class="card-title" href="https://openai.com/index/meet-skydive" target="_blank" rel="noopener noreferrer">Meet Skydive</a>
         </div>
-        <p class="item-summary">Former safety researchers from OpenAI and Anthropic engage with lawmakers on AI regulation.</p>
+        <p class="item-summary">OpenAI announces Skydive, a voice-controlled computer use AI system.</p>
         <div class="card-meta">
-          <a class="source" href="https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/" target="_blank" rel="noopener noreferrer">TechCrunch AI</a>
+          <a class="source" href="https://openai.com/index/meet-skydive" target="_blank" rel="noopener noreferrer">OpenAI Blog</a>
           
-          <span class="age">1d ago</span>
-          <span class="score-bar" title="Quality score: 64/100"><span class="bar-filled">██████</span><span class="bar-empty">░░░░</span> <span class="score-num">64</span></span>
+          <span class="age">13h ago</span>
+          <span class="score-bar" title="Quality score: 72/100"><span class="bar-filled">███████</span><span class="bar-empty">░░░</span> <span class="score-num">72</span></span>
         </div>
       </div>
       <div class="card">
         <div class="card-header">
-          <a class="card-title" href="https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/" target="_blank" rel="noopener noreferrer">OpenAI reportedly sees major revenue slowdown</a>
+          <a class="card-title" href="https://www.bbc.com/news/articles/cr0qjxl5dkwdo" target="_blank" rel="noopener noreferrer">Anthropic boss says &#x27;we don&#x27;t know how&#x27; AI models work</a>
         </div>
-        <p class="item-summary">OpenAI reports significant slowdown in revenue growth amid market competition.</p>
+        <p class="item-summary">Anthropic leadership acknowledges fundamental gaps in understanding how AI models function.</p>
         <div class="card-meta">
-          <a class="source" href="https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/" target="_blank" rel="noopener noreferrer">TechCrunch AI</a>
-          
-          <span class="age">1d ago</span>
-          <span class="score-bar" title="Quality score: 62/100"><span class="bar-filled">██████</span><span class="bar-empty">░░░░</span> <span class="score-num">62</span></span>
+          <a class="source" href="https://news.ycombinator.com/item?id=50891403" target="_blank" rel="noopener noreferrer">Hacker News</a>
+          <span class="upvotes">▲ 32  💬 16</span>
+          <span class="age">15h ago</span>
+          <span class="score-bar" title="Quality score: 68/100"><span class="bar-filled">███████</span><span class="bar-empty">░░░</span> <span class="score-num">68</span></span>
         </div>
       </div>
       <div class="card">
         <div class="card-header">
-          <a class="card-title" href="https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/" target="_blank" rel="noopener noreferrer">Google may have paused its work with data labeling startup Mercor</a>
+          <a class="card-title" href="https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/" target="_blank" rel="noopener noreferrer">OpenAI’s Skydive offers high-speed voice-controlled computer use</a>
         </div>
-        <p class="item-summary">Google reportedly paused a partnership with data labeling startup Mercor.</p>
+        <p class="item-summary">OpenAI&#x27;s Skydive delivers voice-controlled computer interaction at high speed.</p>
         <div class="card-meta">
-          <a class="source" href="https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/" target="_blank" rel="noopener noreferrer">TechCrunch AI</a>
+          <a class="source" href="https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/" target="_blank" rel="noopener noreferrer">TechCrunch AI</a>
           
-          <span class="age">1d ago</span>
+          <span class="age">11h ago</span>
+          <span class="score-bar" title="Quality score: 68/100"><span class="bar-filled">███████</span><span class="bar-empty">░░░</span> <span class="score-num">68</span></span>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+          <a class="card-title" href="https://openai.com/index/preserving-human-understanding" target="_blank" rel="noopener noreferrer">Preserving human understanding in the age of superintelligence</a>
+        </div>
+        <p class="item-summary">OpenAI publishes research on preserving human understanding amid advanced AI development.</p>
+        <div class="card-meta">
+          <a class="source" href="https://openai.com/index/preserving-human-understanding" target="_blank" rel="noopener noreferrer">OpenAI Blog</a>
+          
+          <span class="age">19h ago</span>
+          <span class="score-bar" title="Quality score: 66/100"><span class="bar-filled">███████</span><span class="bar-empty">░░░</span> <span class="score-num">66</span></span>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+          <a class="card-title" href="https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/" target="_blank" rel="noopener noreferrer">Perplexity raises at $35B valuation with participation from Nvidia</a>
+        </div>
+        <p class="item-summary">Perplexity raises funding at $35B valuation with Nvidia participation.</p>
+        <div class="card-meta">
+          <a class="source" href="https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/" target="_blank" rel="noopener noreferrer">TechCrunch AI</a>
+          
+          <span class="age">10h ago</span>
           <span class="score-bar" title="Quality score: 56/100"><span class="bar-filled">██████</span><span class="bar-empty">░░░░</span> <span class="score-num">56</span></span>
         </div>
       </div>
       <div class="card">
         <div class="card-header">
-          <a class="card-title" href="https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/" target="_blank" rel="noopener noreferrer">There’s more to the AI viking slop that’s circulating the internet</a>
+          <a class="card-title" href="https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/" target="_blank" rel="noopener noreferrer">Kara raises $8.2M to cool AI chips with lab-grown diamonds</a>
         </div>
-        <p class="item-summary">Analysis of AI-generated content flooding internet platforms and its broader implications.</p>
+        <p class="item-summary">Kara secures funding to develop lab-grown diamond cooling technology for AI chips.</p>
         <div class="card-meta">
-          <a class="source" href="https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/" target="_blank" rel="noopener noreferrer">TechCrunch AI</a>
+          <a class="source" href="https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/" target="_blank" rel="noopener noreferrer">TechCrunch AI</a>
           
-          <span class="age">17h ago</span>
-          <span class="score-bar" title="Quality score: 50/100"><span class="bar-filled">█████</span><span class="bar-empty">░░░░░</span> <span class="score-num">50</span></span>
-        </div>
-      </div>
-      <div class="card">
-        <div class="card-header">
-          <a class="card-title" href="https://news.ycombinator.com/item?id=50876719" target="_blank" rel="noopener noreferrer">Ask HN: Has anyone written a complex software system with Claude?</a>
-        </div>
-        <p class="item-summary">Discussion thread asking for personal anecdotes about using Claude; aggregated anecdotal content.</p>
-        <div class="card-meta">
-          <a class="source" href="https://news.ycombinator.com/item?id=50876719" target="_blank" rel="noopener noreferrer">Hacker News</a>
-          <span class="upvotes">▲ 43  💬 74</span>
-          <span class="age">18h ago</span>
-          <span class="score-bar" title="Quality score: 30/100"><span class="bar-filled">███</span><span class="bar-empty">░░░░░░░</span> <span class="score-num">30</span></span>
-        </div>
-      </div>
-      <div class="card">
-        <div class="card-header">
-          <a class="card-title" href="https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/" target="_blank" rel="noopener noreferrer">Kaiser nurses set to strike over AI</a>
-        </div>
-        <p class="item-summary">Labor strike news that mentions AI but is primarily about healthcare labor policy, not AI technology.</p>
-        <div class="card-meta">
-          <a class="source" href="https://news.ycombinator.com/item?id=50882583" target="_blank" rel="noopener noreferrer">Hacker News</a>
-          <span class="upvotes">▲ 46  💬 30</span>
-          <span class="age">10h ago</span>
-          <span class="score-bar" title="Quality score: 26/100"><span class="bar-filled">███</span><span class="bar-empty">░░░░░░░</span> <span class="score-num">26</span></span>
+          <span class="age">14h ago</span>
+          <span class="score-bar" title="Quality score: 56/100"><span class="bar-filled">██████</span><span class="bar-empty">░░░░</span> <span class="score-num">56</span></span>
         </div>
       </div>
       </div>
