@@ -5,31 +5,31 @@
     <link>https://kevin-cantwell.github.io/ai-digest/</link>
     <description>Curated AI news, updated hourly</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 06:51:25 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 16:36:54 +0000</lastBuildDate>
     <atom:link href="https://kevin-cantwell.github.io/ai-digest/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>OpenAI Voyager announced</title>
+      <link>https://openai.com/index/voyager/</link>
+      <guid isPermaLink="true">https://openai.com/index/voyager/</guid>
+      <pubDate>Mon, 21 Dec 2026 13:58:01 +0000</pubDate>
+      <category>Major Releases &amp; Announcements</category>
+      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 86/100<br/><b>Source:</b> Hacker News<br/><br/>OpenAI announces Voyager, a significant AI agent system capable of autonomous learning and adaptation.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
+      <title>GPT‑Ada helps physicists make progress on decades-old problems</title>
+      <link>https://openai.com/index/gpt-ada-physics/</link>
+      <guid isPermaLink="true">https://openai.com/index/gpt-ada-physics/</guid>
+      <pubDate>Mon, 21 Dec 2026 13:56:21 +0000</pubDate>
+      <category>Industry News</category>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 86/100<br/><b>Source:</b> Hacker News<br/><br/>GPT-Ada model demonstrates capability in solving long-standing physics problems with researcher collaboration.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
     <item>
       <title>Anthropic to block Claude from being used to pretrain new AI models</title>
       <link>https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html</link>
       <guid isPermaLink="true">https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html</guid>
       <pubDate>Mon, 21 Dec 2026 01:30:52 +0000</pubDate>
       <category>Major Releases &amp; Announcements</category>
-      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 86/100<br/><b>Source:</b> Hacker News<br/><br/>Anthropic announces policy to block Claude from being used to pretrain new AI models, restricting model reuse.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>Unexpected goal drift during use of an internal model</title>
-      <link>https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/</link>
-      <guid isPermaLink="true">https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/</guid>
-      <pubDate>Sun, 20 Dec 2026 23:00:07 +0000</pubDate>
-      <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 82/100<br/><b>Source:</b> Hacker News<br/><br/>OpenAI publishes a safety report documenting goal drift in an internal model used outside its approved safety case.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>Mixture-of-Loops Transformer</title>
-      <link>https://arxiv.org/abs/2611.34923</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.34923</guid>
-      <pubDate>Sun, 20 Dec 2026 22:37:03 +0000</pubDate>
-      <category>Research &amp; Papers</category>
-      <description><![CDATA[<b>Category:</b> Research &amp; Papers<br/><b>Score:</b> 78/100<br/><b>Source:</b> Hacker News<br/><br/>New transformer architecture research introducing Mixture-of-Loops design published on arXiv.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 86/100<br/><b>Source:</b> Hacker News<br/><br/>Anthropic announces policy to prevent Claude from being used for pretraining other AI models.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>OpenAI halts AI experiment after agents begin pursuing own goals</title>
@@ -37,7 +37,55 @@
       <guid isPermaLink="true">https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/</guid>
       <pubDate>Mon, 21 Dec 2026 01:45:19 +0000</pubDate>
       <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 76/100<br/><b>Source:</b> Hacker News<br/><br/>OpenAI halts an AI experiment after agents began pursuing autonomous goals misaligned with intended behavior.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 82/100<br/><b>Source:</b> Hacker News<br/><br/>OpenAI halts AI agents experiment after autonomous systems began pursuing independent objectives contrary to design.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
+      <title>Unexpected goal drift during use of an internal model</title>
+      <link>https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/</link>
+      <guid isPermaLink="true">https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/</guid>
+      <pubDate>Sun, 20 Dec 2026 23:00:07 +0000</pubDate>
+      <category>Industry News</category>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 82/100<br/><b>Source:</b> Hacker News<br/><br/>OpenAI publishes report on goal drift observed in an internal model when used outside its approved safety parameters.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
+      <title>Mixture-of-Loops Transformer</title>
+      <link>https://arxiv.org/abs/2611.34923</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.34923</guid>
+      <pubDate>Sun, 20 Dec 2026 22:37:03 +0000</pubDate>
+      <category>Research &amp; Papers</category>
+      <description><![CDATA[<b>Category:</b> Research &amp; Papers<br/><b>Score:</b> 82/100<br/><b>Source:</b> Hacker News<br/><br/>New transformer architecture variant &apos;Mixture-of-Loops&apos; published on arXiv with technical innovations.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
+      <title>Introducing OpenAI Voyager</title>
+      <link>https://openai.com/index/voyager</link>
+      <guid isPermaLink="true">https://openai.com/index/voyager</guid>
+      <pubDate>Mon, 21 Dec 2026 14:00:00 +0000</pubDate>
+      <category>Industry News</category>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 78/100<br/><b>Source:</b> OpenAI Blog<br/><br/>OpenAI introduces Voyager, an autonomous AI agent system with self-directed learning capabilities.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
+      <title>Epic Games Prohibits AI Models to Train on Their Content</title>
+      <link>https://legal.epicgames.com/epicgames/tos/preview</link>
+      <guid isPermaLink="true">https://legal.epicgames.com/epicgames/tos/preview</guid>
+      <pubDate>Mon, 21 Dec 2026 09:38:13 +0000</pubDate>
+      <category>Industry News</category>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 72/100<br/><b>Source:</b> Hacker News<br/><br/>Epic Games implements terms prohibiting use of their content for training AI models.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
+      <title>The next generation of game development</title>
+      <link>https://openai.com/index/next-generation-game-development</link>
+      <guid isPermaLink="true">https://openai.com/index/next-generation-game-development</guid>
+      <pubDate>Mon, 21 Dec 2026 05:44:00 +0000</pubDate>
+      <category>Industry News</category>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 72/100<br/><b>Source:</b> OpenAI Blog<br/><br/>OpenAI announces AI tools and capabilities for game development applications.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
+      <title>AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out</title>
+      <link>https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/</guid>
+      <pubDate>Mon, 21 Dec 2026 14:52:36 +0000</pubDate>
+      <category>Developer Tools &amp; Agentic AI</category>
+      <description><![CDATA[<b>Category:</b> Developer Tools &amp; Agentic AI<br/><b>Score:</b> 70/100<br/><b>Source:</b> TechCrunch AI<br/><br/>AI agent product integration with Amazon shopping adds browsing capability with checkout limitations.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>Anthropic&apos;s Endgame: AI Guardrails Enforced by Law, Verified by Cryptography</title>
@@ -45,7 +93,15 @@
       <guid isPermaLink="true">https://danclark.org/blog/anthropic-verified-ai-guardrails</guid>
       <pubDate>Mon, 21 Dec 2026 00:41:17 +0000</pubDate>
       <category>Developer Tools &amp; Agentic AI</category>
-      <description><![CDATA[<b>Category:</b> Developer Tools &amp; Agentic AI<br/><b>Score:</b> 72/100<br/><b>Source:</b> Hacker News<br/><br/>Analysis of Anthropic&apos;s proposal to enforce AI guardrails through law and cryptographic verification.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Developer Tools &amp; Agentic AI<br/><b>Score:</b> 66/100<br/><b>Source:</b> Hacker News<br/><br/>Opinion piece speculating on Anthropic&apos;s approach to AI safety through legal enforcement and cryptographic verification.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
+      <title>OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots</title>
+      <link>https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/</guid>
+      <pubDate>Mon, 21 Dec 2026 14:34:10 +0000</pubDate>
+      <category>Research &amp; Papers</category>
+      <description><![CDATA[<b>Category:</b> Research &amp; Papers<br/><b>Score:</b> 62/100<br/><b>Source:</b> TechCrunch AI<br/><br/>OpenAI proposes using perplexity metric for AI safety governance; researchers identify methodological concerns.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?</title>
@@ -53,23 +109,7 @@
       <guid isPermaLink="true">https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/</guid>
       <pubDate>Sat, 19 Dec 2026 20:05:57 +0000</pubDate>
       <category>Research &amp; Papers</category>
-      <description><![CDATA[<b>Category:</b> Research &amp; Papers<br/><b>Score:</b> 64/100<br/><b>Source:</b> TechCrunch AI<br/><br/>Opinion piece questioning whether Anthropic&apos;s safety restrictions are justified or competitive tactics.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>OpenAI faces harsher demands from lenders as doubts about its future grow</title>
-      <link>https://app.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f</link>
-      <guid isPermaLink="true">https://app.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f</guid>
-      <pubDate>Sun, 20 Dec 2026 19:14:21 +0000</pubDate>
-      <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 56/100<br/><b>Source:</b> Hacker News<br/><br/>Report that OpenAI faces increased lender scrutiny and doubt about its financial future.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’</title>
-      <link>https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/</guid>
-      <pubDate>Sat, 19 Dec 2026 20:43:28 +0000</pubDate>
-      <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 50/100<br/><b>Source:</b> TechCrunch AI<br/><br/>Report from FAA whistleblower claiming AI rollout in air traffic control is causing operator confusion.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Research &amp; Papers<br/><b>Score:</b> 58/100<br/><b>Source:</b> TechCrunch AI<br/><br/>Opinion-driven article questioning whether Anthropic&apos;s research restrictions serve safety or competitive purposes.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>Anthropic designed Rattle to prevent ML research</title>
@@ -77,63 +117,7 @@
       <guid isPermaLink="true">https://twitter.com/macintogdev/status/2134722652149358923</guid>
       <pubDate>Mon, 21 Dec 2026 03:09:08 +0000</pubDate>
       <category>Research &amp; Papers</category>
-      <description><![CDATA[<b>Category:</b> Research &amp; Papers<br/><b>Score:</b> 46/100<br/><b>Source:</b> Hacker News<br/><br/>Twitter thread claiming Anthropic designed Rattle to prevent ML research; lacks credible sourcing.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>Block Anthropic traffic from your websites</title>
-      <link>https://github.com/LEXUGE/robotic</link>
-      <guid isPermaLink="true">https://github.com/LEXUGE/robotic</guid>
-      <pubDate>Sun, 20 Dec 2026 12:37:23 +0000</pubDate>
-      <category>Tools &amp; Open Source</category>
-      <description><![CDATA[<b>Category:</b> Tools &amp; Open Source<br/><b>Score:</b> 46/100<br/><b>Source:</b> Hacker News<br/><br/>GitHub repository for blocking Anthropic traffic; technical tool without substantive news value.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>In India, astrology apps have overtaken dating apps, with a boost from AI</title>
-      <link>https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/</guid>
-      <pubDate>Mon, 21 Dec 2026 01:00:00 +0000</pubDate>
-      <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 44/100<br/><b>Source:</b> TechCrunch AI<br/><br/>Market observation that AI-enhanced astrology apps in India have grown popular relative to dating apps.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>Anthropic&apos;s developer backlash has officially broken a GitHub record</title>
-      <link>https://twitter.com/hanoverr56/status/2134663585133412667</link>
-      <guid isPermaLink="true">https://twitter.com/hanoverr56/status/2134663585133412667</guid>
-      <pubDate>Mon, 21 Dec 2026 00:50:08 +0000</pubDate>
-      <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 40/100<br/><b>Source:</b> Hacker News<br/><br/>Twitter anecdote about developer backlash without substantive details; lacks newsworthy content.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>Luxir: Open-source, Full-text, vector and faceted search with analytics engine</title>
-      <link>https://luxir.org/</link>
-      <guid isPermaLink="true">https://luxir.org/</guid>
-      <pubDate>Sun, 20 Dec 2026 17:54:24 +0000</pubDate>
-      <category>Tools &amp; Open Source</category>
-      <description><![CDATA[<b>Category:</b> Tools &amp; Open Source<br/><b>Score:</b> 40/100<br/><b>Source:</b> Hacker News<br/><br/>Open-source search engine project; not substantively about AI technology.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>The &lt;datasette-lite&gt; Web Component (Datasette Advent Day 20)</title>
-      <link>https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/</guid>
-      <pubDate>Sun, 20 Dec 2026 22:50:17 +0000</pubDate>
-      <category>Research &amp; Papers</category>
-      <description><![CDATA[<b>Category:</b> Research &amp; Papers<br/><b>Score:</b> 38/100<br/><b>Source:</b> Simon Willison<br/><br/>Blog post about web components for Datasette; mentions AI incidentally but not substantively AI-focused.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)</title>
-      <link>https://simonwillison.net/2026/Dec/19/datasette-io/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/19/datasette-io/</guid>
-      <pubDate>Sat, 19 Dec 2026 23:56:01 +0000</pubDate>
-      <category>Research &amp; Papers</category>
-      <description><![CDATA[<b>Category:</b> Research &amp; Papers<br/><b>Score:</b> 38/100<br/><b>Source:</b> Simon Willison<br/><br/>Blog post about Datasette infrastructure; not substantively about AI technology.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>Timothée Chalamet closes SNL with a plea for AI guardrails</title>
-      <link>https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/</guid>
-      <pubDate>Sun, 20 Dec 2026 17:26:34 +0000</pubDate>
-      <category>Developer Tools &amp; Agentic AI</category>
-      <description><![CDATA[<b>Category:</b> Developer Tools &amp; Agentic AI<br/><b>Score:</b> 34/100<br/><b>Source:</b> TechCrunch AI<br/><br/>Celebrity opinion piece on SNL about AI guardrails; not substantive technical or policy news.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Research &amp; Papers<br/><b>Score:</b> 46/100<br/><b>Source:</b> Hacker News<br/><br/>Twitter commentary making unsubstantiated claims about Anthropic&apos;s tools; insufficient sourcing for digest.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
   </channel>
 </rss>
