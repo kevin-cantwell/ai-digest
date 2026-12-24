@@ -5,7 +5,7 @@
     <link>https://kevin-cantwell.github.io/ai-digest/</link>
     <description>Curated AI news, updated hourly</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 02:13:44 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 09:49:27 +0000</lastBuildDate>
     <atom:link href="https://kevin-cantwell.github.io/ai-digest/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Bringing real-time security oversight to AI agents</title>
@@ -13,7 +13,15 @@
       <guid isPermaLink="true">https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</guid>
       <pubDate>Tue, 22 Dec 2026 14:02:46 +0000</pubDate>
       <category>Developer Tools &amp; Agentic AI</category>
-      <description><![CDATA[<b>Category:</b> Developer Tools &amp; Agentic AI<br/><b>Score:</b> 88/100<br/><b>Source:</b> Google DeepMind<br/><br/>Google DeepMind research on real-time security monitoring and oversight mechanisms for AI agents.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Developer Tools &amp; Agentic AI<br/><b>Score:</b> 88/100<br/><b>Source:</b> Google DeepMind<br/><br/>Google DeepMind research on real-time security monitoring for AI agents.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
+      <title>An update on OpenAI’s approach to safety cases</title>
+      <link>https://openai.com/index/openai-safety-cases-update</link>
+      <guid isPermaLink="true">https://openai.com/index/openai-safety-cases-update</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Industry News</category>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 86/100<br/><b>Source:</b> OpenAI Blog<br/><br/>OpenAI&apos;s formal update on safety case methodology and AI governance approach.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B</title>
@@ -29,31 +37,7 @@
       <guid isPermaLink="true">https://www.baseten.co/blog/inference-engineering-for-decision-models/</guid>
       <pubDate>Wed, 23 Dec 2026 17:15:15 +0000</pubDate>
       <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 82/100<br/><b>Source:</b> Hacker News<br/><br/>Technical guide on inference engineering practices for decision-making AI models.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>An update on OpenAI’s approach to safety cases</title>
-      <link>https://openai.com/index/openai-safety-cases-update</link>
-      <guid isPermaLink="true">https://openai.com/index/openai-safety-cases-update</guid>
-      <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
-      <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 80/100<br/><b>Source:</b> OpenAI Blog<br/><br/>OpenAI publishes update on their approach to AI safety case development and evaluation.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB</title>
-      <link>https://github.com/erfanzar/inferrex</link>
-      <guid isPermaLink="true">https://github.com/erfanzar/inferrex</guid>
-      <pubDate>Wed, 23 Dec 2026 13:43:24 +0000</pubDate>
-      <category>Tools &amp; Open Source</category>
-      <description><![CDATA[<b>Category:</b> Tools &amp; Open Source<br/><b>Score:</b> 76/100<br/><b>Source:</b> Hacker News<br/><br/>Open-source LLM inference engine implementation in Rust and Metal supporting large MoE models efficiently.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>Targeted model compression leads to compute multipliers</title>
-      <link>https://www.doubleai.com/research/compression-and-mechanistic-intervention</link>
-      <guid isPermaLink="true">https://www.doubleai.com/research/compression-and-mechanistic-intervention</guid>
-      <pubDate>Wed, 23 Dec 2026 06:36:28 +0000</pubDate>
-      <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 76/100<br/><b>Source:</b> Hacker News<br/><br/>Research on model compression techniques and their effects on computational efficiency.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 82/100<br/><b>Source:</b> Hacker News<br/><br/>Technical guide on inference engineering practices for decision-making models.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>Anthropic&apos;s &quot;shadow company&quot; of AI agents</title>
@@ -61,7 +45,31 @@
       <guid isPermaLink="true">https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/</guid>
       <pubDate>Wed, 23 Dec 2026 20:58:30 +0000</pubDate>
       <category>Developer Tools &amp; Agentic AI</category>
-      <description><![CDATA[<b>Category:</b> Developer Tools &amp; Agentic AI<br/><b>Score:</b> 74/100<br/><b>Source:</b> Hacker News<br/><br/>Report on Anthropic&apos;s deployment of AI agents for internal work processes and organizational changes.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Developer Tools &amp; Agentic AI<br/><b>Score:</b> 80/100<br/><b>Source:</b> Hacker News<br/><br/>Report on Anthropic&apos;s autonomous AI agent deployment and workplace implications.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
+      <title>Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB</title>
+      <link>https://github.com/erfanzar/inferrex</link>
+      <guid isPermaLink="true">https://github.com/erfanzar/inferrex</guid>
+      <pubDate>Wed, 23 Dec 2026 13:43:24 +0000</pubDate>
+      <category>Tools &amp; Open Source</category>
+      <description><![CDATA[<b>Category:</b> Tools &amp; Open Source<br/><b>Score:</b> 76/100<br/><b>Source:</b> Hacker News<br/><br/>Open-source LLM inference engine achieving efficient 95B MoE model execution.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
+      <title>Anthropic removed criticism of the company from Claude&apos;s pretraining data [pdf]</title>
+      <link>https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149</link>
+      <guid isPermaLink="true">https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149</guid>
+      <pubDate>Wed, 23 Dec 2026 14:17:17 +0000</pubDate>
+      <category>Research &amp; Papers</category>
+      <description><![CDATA[<b>Category:</b> Research &amp; Papers<br/><b>Score:</b> 74/100<br/><b>Source:</b> Hacker News<br/><br/>Analysis of Anthropic&apos;s training data curation practices regarding company criticism.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
+      <title>[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines</title>
+      <link>https://latent.space/p/ainews-agent-oversight/</link>
+      <guid isPermaLink="true">https://latent.space/p/ainews-agent-oversight/</guid>
+      <pubDate>Thu, 24 Dec 2026 08:09:05 +0000</pubDate>
+      <category>Industry News</category>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 74/100<br/><b>Source:</b> Latent Space<br/><br/>Latent Space newsletter covering agent oversight developments at major AI labs.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>Animating worlds</title>
@@ -69,7 +77,7 @@
       <guid isPermaLink="true">https://openai.com/index/animating-worlds</guid>
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
       <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 72/100<br/><b>Source:</b> OpenAI Blog<br/><br/>OpenAI research on video generation and world animation capabilities.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 72/100<br/><b>Source:</b> OpenAI Blog<br/><br/>OpenAI research or product release on world animation capabilities.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra</title>
@@ -77,7 +85,7 @@
       <guid isPermaLink="true">https://openai.com/index/chatgpt-financial-services-updates</guid>
       <pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
       <category>Major Releases &amp; Announcements</category>
-      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 72/100<br/><b>Source:</b> OpenAI Blog<br/><br/>OpenAI announces financial services ChatGPT product with new capabilities.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 72/100<br/><b>Source:</b> OpenAI Blog<br/><br/>OpenAI announces financial services ChatGPT variant with GPT-6.3 Astra updates.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>Cognition brings its AI coding agent Devin to iPhone and iPad</title>
@@ -88,12 +96,20 @@
       <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 68/100<br/><b>Source:</b> TechCrunch AI<br/><br/>Cognition releases Devin AI coding agent on mobile platforms.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
-      <title>[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy</title>
-      <link>https://latent.space/p/ainews-claude-opus-sonnet-5-6/</link>
-      <guid isPermaLink="true">https://latent.space/p/ainews-claude-opus-sonnet-5-6/</guid>
-      <pubDate>Tue, 22 Dec 2026 03:18:21 +0000</pubDate>
-      <category>Major Releases &amp; Announcements</category>
-      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 60/100<br/><b>Source:</b> Latent Space<br/><br/>December 21, 2026 — Opus leads on intelligence and cost efficiency as developers push back on Anthropic’s pretraining safeguards.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <title>Inside Anthropic, AI agents run the show and humans try to catch up</title>
+      <link>https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/</guid>
+      <pubDate>Wed, 23 Dec 2026 18:51:10 +0000</pubDate>
+      <category>Developer Tools &amp; Agentic AI</category>
+      <description><![CDATA[<b>Category:</b> Developer Tools &amp; Agentic AI<br/><b>Score:</b> 64/100<br/><b>Source:</b> TechCrunch AI<br/><br/>Feature article on AI agents deployed at Anthropic with workplace culture angle.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
+      <title>Did OpenAI just ban Codex from composing music through code?</title>
+      <link>https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/</guid>
+      <pubDate>Thu, 24 Dec 2026 05:23:39 +0000</pubDate>
+      <category>Developer Tools &amp; Agentic AI</category>
+      <description><![CDATA[<b>Category:</b> Developer Tools &amp; Agentic AI<br/><b>Score:</b> 58/100<br/><b>Source:</b> Hacker News<br/><br/>Reddit speculation about OpenAI policy changes lacks substantive evidence.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>Claude 5.6 kills guaranteed JSON outputs and bills you when it fails</title>
@@ -101,7 +117,7 @@
       <guid isPermaLink="true">https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html</guid>
       <pubDate>Wed, 23 Dec 2026 13:19:20 +0000</pubDate>
       <category>Major Releases &amp; Announcements</category>
-      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 56/100<br/><b>Source:</b> Hacker News<br/><br/>Report of changes to Claude model&apos;s JSON output guarantees and billing policy.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 50/100<br/><b>Source:</b> Hacker News<br/><br/>Unverified claim about Claude model feature removal and billing changes.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>Datasette Edit (Datasette Advent Day 23)</title>
@@ -109,7 +125,7 @@
       <guid isPermaLink="true">https://simonwillison.net/2026/Dec/23/datasette-edit/</guid>
       <pubDate>Wed, 23 Dec 2026 23:55:15 +0000</pubDate>
       <category>Research &amp; Papers</category>
-      <description><![CDATA[<b>Category:</b> Research &amp; Papers<br/><b>Score:</b> 50/100<br/><b>Source:</b> Simon Willison<br/><br/>Blog post on Datasette Edit feature with tangential AI relevance.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Research &amp; Papers<br/><b>Score:</b> 50/100<br/><b>Source:</b> Simon Willison<br/><br/>Technical post on Datasette tooling with minor AI relevance.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>datasette-export-database 0.3a3</title>
@@ -118,22 +134,6 @@
       <pubDate>Tue, 22 Dec 2026 23:57:20 +0000</pubDate>
       <category>Research &amp; Papers</category>
       <description><![CDATA[<b>Category:</b> Research &amp; Papers<br/><b>Score:</b> 50/100<br/><b>Source:</b> Simon Willison<br/><br/>Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugi<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>Ask HN: Will &quot;AI Safety and Guardrails&quot; ultimately lead us to a dystopia?</title>
-      <link>https://news.ycombinator.com/item?id=51020354</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51020354</guid>
-      <pubDate>Wed, 23 Dec 2026 08:57:45 +0000</pubDate>
-      <category>Developer Tools &amp; Agentic AI</category>
-      <description><![CDATA[<b>Category:</b> Developer Tools &amp; Agentic AI<br/><b>Score:</b> 48/100<br/><b>Source:</b> Hacker News<br/><br/>Hacker News discussion thread asking opinion-based question about AI safety philosophy.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>Anthropic removed criticism of the company from Claude&apos;s pretraining data [pdf]</title>
-      <link>https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149</link>
-      <guid isPermaLink="true">https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149</guid>
-      <pubDate>Wed, 23 Dec 2026 14:17:17 +0000</pubDate>
-      <category>Research &amp; Papers</category>
-      <description><![CDATA[<b>Category:</b> Research &amp; Papers<br/><b>Score:</b> 46/100<br/><b>Source:</b> Hacker News<br/><br/>Unverified allegation about data curation practices lacking substantive documentation.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
   </channel>
 </rss>
