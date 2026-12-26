@@ -5,7 +5,7 @@
     <link>https://kevin-cantwell.github.io/ai-digest/</link>
     <description>Curated AI news, updated hourly</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 02:45:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 09:25:00 +0000</lastBuildDate>
     <atom:link href="https://kevin-cantwell.github.io/ai-digest/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>In defense of OpenAI’s anti-capitalist poet AI agents</title>
@@ -24,12 +24,20 @@
       <description><![CDATA[<b>Category:</b> Developer Tools &amp; Agentic AI<br/><b>Score:</b> 90/100<br/><b>Source:</b> Hacker News<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
+      <title>SpaceX is training a 3.6T looped model on 220k GB300s</title>
+      <link>https://twitter.com/elonmusk/status/2136508265571721228</link>
+      <guid isPermaLink="true">https://twitter.com/elonmusk/status/2136508265571721228</guid>
+      <pubDate>Sat, 26 Dec 2026 01:23:46 +0000</pubDate>
+      <category>Research &amp; Papers</category>
+      <description><![CDATA[<b>Category:</b> Research &amp; Papers<br/><b>Score:</b> 80/100<br/><b>Source:</b> Hacker News<br/><br/>SpaceX reports training a 3.6 trillion parameter model on 220,000 GB300 GPUs, indicating significant AI infrastructure investment.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
       <title>How Google builds a data center supply chain AI platform with ADK and MCP</title>
       <link>https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/</link>
       <guid isPermaLink="true">https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/</guid>
       <pubDate>Fri, 25 Dec 2026 17:35:19 +0000</pubDate>
       <category>Developer Tools &amp; Agentic AI</category>
-      <description><![CDATA[<b>Category:</b> Developer Tools &amp; Agentic AI<br/><b>Score:</b> 80/100<br/><b>Source:</b> Hacker News<br/><br/>Google describes building a data center supply chain AI platform using ADK and MCP technologies.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Developer Tools &amp; Agentic AI<br/><b>Score:</b> 80/100<br/><b>Source:</b> Hacker News<br/><br/>Google details its use of ADK and MCP protocols to build an AI platform for data center supply chain management.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?</title>
@@ -48,28 +56,12 @@
       <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 80/100<br/><b>Source:</b> Simon Willison<br/><br/>How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template, GitHub Actions, <br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
-      <title>Bash is the only tool a coding agent needs</title>
-      <link>https://ytimesy.com/blog/bash-only</link>
-      <guid isPermaLink="true">https://ytimesy.com/blog/bash-only</guid>
-      <pubDate>Sat, 26 Dec 2026 00:25:10 +0000</pubDate>
-      <category>Tools &amp; Open Source</category>
-      <description><![CDATA[<b>Category:</b> Tools &amp; Open Source<br/><b>Score:</b> 75/100<br/><b>Source:</b> Hacker News<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines</title>
-      <link>https://latent.space/p/ainews-agent-oversight/</link>
-      <guid isPermaLink="true">https://latent.space/p/ainews-agent-oversight/</guid>
-      <pubDate>Thu, 24 Dec 2026 08:09:05 +0000</pubDate>
-      <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 74/100<br/><b>Source:</b> Latent Space<br/><br/>Analysis of agent oversight approaches at OpenAI, Anthropic, and Thinking Machines.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
       <title>Show HN: Rogue – Edit open-weight language models without using a refusal vector</title>
       <link>https://github.com/italianconcerto/roguelm</link>
       <guid isPermaLink="true">https://github.com/italianconcerto/roguelm</guid>
       <pubDate>Fri, 25 Dec 2026 17:48:18 +0000</pubDate>
       <category>Tools &amp; Open Source</category>
-      <description><![CDATA[<b>Category:</b> Tools &amp; Open Source<br/><b>Score:</b> 72/100<br/><b>Source:</b> Hacker News<br/><br/>Open-source tool for editing open-weight language models without using refusal vectors.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Tools &amp; Open Source<br/><b>Score:</b> 72/100<br/><b>Source:</b> Hacker News<br/><br/>Open-source tool enables editing of open-weight language models by manipulating refusal vectors.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>Mistral Vibe harness update significantly boosts Mistral 5 benchmark scores</title>
@@ -77,7 +69,7 @@
       <guid isPermaLink="true">https://twitter.com/MistralAI/status/2136113685974421903</guid>
       <pubDate>Fri, 25 Dec 2026 15:36:31 +0000</pubDate>
       <category>Research &amp; Papers</category>
-      <description><![CDATA[<b>Category:</b> Research &amp; Papers<br/><b>Score:</b> 72/100<br/><b>Source:</b> Hacker News<br/><br/>Mistral releases vibe harness update that improves Mistral 5 benchmark performance.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Research &amp; Papers<br/><b>Score:</b> 72/100<br/><b>Source:</b> Hacker News<br/><br/>Mistral AI releases a &apos;Vibe harness&apos; update that improves performance benchmarks for Mistral 5 model.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>Inference Cooperative</title>
@@ -96,12 +88,12 @@
       <description><![CDATA[<b>Category:</b> Research &amp; Papers<br/><b>Score:</b> 65/100<br/><b>Source:</b> Simon Willison<br/><br/>Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia&apos;s project that supports publishing SQLite databases using the AT Protocol that backs Bluesky.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
-      <title>The Death of Human Code Review? — Greptile CEO Daksh Gupta</title>
-      <link>https://latent.space/p/greptile/</link>
-      <guid isPermaLink="true">https://latent.space/p/greptile/</guid>
-      <pubDate>Thu, 24 Dec 2026 19:22:22 +0000</pubDate>
-      <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 62/100<br/><b>Source:</b> Latent Space<br/><br/>Interview with Greptile CEO on AI tools for code review and their impact on human developers.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <title>Bash is the only tool a coding agent needs</title>
+      <link>https://ytimesy.com/blog/bash-only</link>
+      <guid isPermaLink="true">https://ytimesy.com/blog/bash-only</guid>
+      <pubDate>Sat, 26 Dec 2026 00:25:10 +0000</pubDate>
+      <category>Tools &amp; Open Source</category>
+      <description><![CDATA[<b>Category:</b> Tools &amp; Open Source<br/><b>Score:</b> 60/100<br/><b>Source:</b> Hacker News<br/><br/>Opinion piece argues bash scripting is sufficient for autonomous coding agents without specialized frameworks.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>AI Is an Anti-Tool</title>
@@ -112,12 +104,28 @@
       <description><![CDATA[<b>Category:</b> Tools &amp; Open Source<br/><b>Score:</b> 60/100<br/><b>Source:</b> Hacker News<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
+      <title>The Death of Human Code Review? — Greptile CEO Daksh Gupta</title>
+      <link>https://latent.space/p/greptile/</link>
+      <guid isPermaLink="true">https://latent.space/p/greptile/</guid>
+      <pubDate>Thu, 24 Dec 2026 19:22:22 +0000</pubDate>
+      <category>Industry News</category>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 56/100<br/><b>Source:</b> Latent Space<br/><br/>Interview with Greptile CEO on AI&apos;s impact on code review workflows and human developer roles.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
       <title>Popular to-do app Things now works with ChatGPT and Claude</title>
       <link>https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/</link>
       <guid isPermaLink="true">https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/</guid>
       <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
       <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 54/100<br/><b>Source:</b> TechCrunch AI<br/><br/>Popular to-do app Things integrates ChatGPT and Claude functionality.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 54/100<br/><b>Source:</b> TechCrunch AI<br/><br/>To-do app Things integrates ChatGPT and Claude APIs for enhanced productivity features.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
+      <title>Ask HN: How to use left over tokens of LLM subscriptions</title>
+      <link>https://news.ycombinator.com/item?id=51053043</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51053043</guid>
+      <pubDate>Fri, 25 Dec 2026 19:42:37 +0000</pubDate>
+      <category>Industry News</category>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 50/100<br/><b>Source:</b> Hacker News<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>Pope Leo&apos;s Christmas message: &apos;Wake-up call&apos; needed on AI</title>
