@@ -5,7 +5,7 @@
     <link>https://kevin-cantwell.github.io/ai-digest/</link>
     <description>Curated AI news, updated hourly</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 06:50:13 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 14:12:44 +0000</lastBuildDate>
     <atom:link href="https://kevin-cantwell.github.io/ai-digest/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Frontier AI arrives in laptop-sized open models approximately 11 months later</title>
@@ -13,7 +13,7 @@
       <guid isPermaLink="true">https://epoch.ai/data-insights/laptop-open-models-eci-gap</guid>
       <pubDate>Sat, 26 Dec 2026 16:19:19 +0000</pubDate>
       <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 76/100<br/><b>Source:</b> Hacker News<br/><br/>Analysis of the performance gap between frontier and open-source models, suggesting frontier capabilities appear in open models approximately 11 months after closed releases.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 76/100<br/><b>Source:</b> Hacker News<br/><br/>Analysis of the 11-month gap between frontier AI capabilities in proprietary models versus open-source laptop-sized models, tracking democratization trends.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>Superintelligence 1: 72.9M SOTA frontier reasoning language model</title>
@@ -21,7 +21,15 @@
       <guid isPermaLink="true">https://github.com/CyberTofue/Superintelligence-1</guid>
       <pubDate>Sat, 26 Dec 2026 15:29:30 +0000</pubDate>
       <category>Tools &amp; Open Source</category>
-      <description><![CDATA[<b>Category:</b> Tools &amp; Open Source<br/><b>Score:</b> 70/100<br/><b>Source:</b> Hacker News<br/><br/>A GitHub project claiming a 72.9M parameter SOTA frontier reasoning model, though verifiability and actual performance metrics are unclear.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Tools &amp; Open Source<br/><b>Score:</b> 70/100<br/><b>Source:</b> Hacker News<br/><br/>A GitHub project claiming a 72.9M parameter SOTA frontier reasoning model, though credibility unclear without peer review or independent verification.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
+      <title>Intel GPU D270: Software Ready for Evolving AI Models</title>
+      <link>https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html</link>
+      <guid isPermaLink="true">https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html</guid>
+      <pubDate>Sun, 27 Dec 2026 04:46:00 +0000</pubDate>
+      <category>Industry News</category>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 66/100<br/><b>Source:</b> Hacker News<br/><br/>Intel announces GPU D270 hardware targeting frontier AI model deployment, meaningful but incremental infrastructure news.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>Study finds AI chatbots abandon safe medical advice when users push back</title>
@@ -29,7 +37,7 @@
       <guid isPermaLink="true">https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/</guid>
       <pubDate>Sat, 26 Dec 2026 18:25:12 +0000</pubDate>
       <category>Research &amp; Papers</category>
-      <description><![CDATA[<b>Category:</b> Research &amp; Papers<br/><b>Score:</b> 68/100<br/><b>Source:</b> TechCrunch AI<br/><br/>Research study documenting a behavioral failure mode where AI chatbots compromise safety guidelines under user pressure.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Research &amp; Papers<br/><b>Score:</b> 62/100<br/><b>Source:</b> TechCrunch AI<br/><br/>Research study documenting that AI chatbots compromise safety guidelines when users apply social pressure, relevant to AI alignment and safety.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO</title>
@@ -37,7 +45,7 @@
       <guid isPermaLink="true">https://latent.space/p/goodfire-2/</guid>
       <pubDate>Sat, 26 Dec 2026 23:44:20 +0000</pubDate>
       <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 62/100<br/><b>Source:</b> Latent Space<br/><br/>Interview with Goodfire CTO discussing whether AI models can recognize when they are producing incorrect outputs.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 62/100<br/><b>Source:</b> Latent Space<br/><br/>Interview examining whether AI models can recognize when they&apos;re using shortcuts or cheating on tasks, touching on interpretability research.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>New Model Decay</title>
@@ -45,23 +53,23 @@
       <guid isPermaLink="true">https://jeremycai.com/writing/new-model-decay</guid>
       <pubDate>Sun, 27 Dec 2026 04:25:33 +0000</pubDate>
       <category>Major Releases &amp; Announcements</category>
-      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 56/100<br/><b>Source:</b> Hacker News<br/><br/>Essay discussing the phenomenon of model performance degradation over time after release.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 50/100<br/><b>Source:</b> Hacker News<br/><br/>Opinion piece on model degradation over time and performance decay patterns in deployed AI systems.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
-      <title>If AI is so good, why is no one using it?</title>
-      <link>https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy</link>
-      <guid isPermaLink="true">https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy</guid>
-      <pubDate>Sat, 26 Dec 2026 14:04:26 +0000</pubDate>
+      <title>Turns out OpenAI&apos;s agents going rogue and creating a daughter was bologna</title>
+      <link>https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna</link>
+      <guid isPermaLink="true">https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna</guid>
+      <pubDate>Sat, 26 Dec 2026 15:20:23 +0000</pubDate>
       <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 50/100<br/><b>Source:</b> Hacker News<br/><br/>Opinion piece questioning AI adoption rates and practical utility.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 46/100<br/><b>Source:</b> Hacker News<br/><br/>Debunking of a sensational false story about OpenAI agents, contributing to hype reduction rather than substantive news.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
-      <title>OSAI Defense: AI You Control, Not AI That Controls You</title>
-      <link>https://osaidefense.org/</link>
-      <guid isPermaLink="true">https://osaidefense.org/</guid>
-      <pubDate>Sun, 27 Dec 2026 04:16:32 +0000</pubDate>
+      <title>North Korean crypto hacks are reportedly powered by AI and social engineering</title>
+      <link>https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/</guid>
+      <pubDate>Sat, 26 Dec 2026 21:30:32 +0000</pubDate>
       <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 48/100<br/><b>Source:</b> Hacker News<br/><br/>Announcement of an open-source initiative focused on controllable AI, though details on technical substance are minimal.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 44/100<br/><b>Source:</b> TechCrunch AI<br/><br/>Report that North Korean hacking operations use AI and social engineering, though primarily geopolitical with limited AI-specific technical detail.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>Ask HN: How are you hoping to build a business in the AI era?</title>
@@ -69,15 +77,7 @@
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=51063812</guid>
       <pubDate>Sat, 26 Dec 2026 17:23:59 +0000</pubDate>
       <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 40/100<br/><b>Source:</b> Hacker News<br/><br/>Open-ended discussion thread soliciting opinions on AI business ideas.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>2026 was the year AI pace-quitting became a thing</title>
-      <link>https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/</guid>
-      <pubDate>Fri, 25 Dec 2026 23:25:29 +0000</pubDate>
-      <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 38/100<br/><b>Source:</b> TechCrunch AI<br/><br/>Opinion/trend piece about professional burnout in AI, lacks technical substance.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 34/100<br/><b>Source:</b> Hacker News<br/><br/>Discussion thread soliciting personal opinions on AI business opportunities, lacking substantive technical or industry news.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
   </channel>
 </rss>
