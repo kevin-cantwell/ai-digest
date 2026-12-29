@@ -5,23 +5,15 @@
     <link>https://kevin-cantwell.github.io/ai-digest/</link>
     <description>Curated AI news, updated hourly</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 05:54:09 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 14:31:17 +0000</lastBuildDate>
     <atom:link href="https://kevin-cantwell.github.io/ai-digest/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>Dedicated cryptanalysis safeguards for Gemini</title>
-      <link>https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</link>
-      <guid isPermaLink="true">https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</guid>
-      <pubDate>Sun, 27 Dec 2026 14:50:31 +0000</pubDate>
-      <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 82/100<br/><b>Source:</b> Google DeepMind<br/><br/>Google DeepMind announces cryptanalysis safeguards added to Gemini.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>Google says it’s adding guardrails to prevent Gemini from weakening cryptography</title>
-      <link>https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/</guid>
-      <pubDate>Sun, 27 Dec 2026 19:32:22 +0000</pubDate>
-      <category>Developer Tools &amp; Agentic AI</category>
-      <description><![CDATA[<b>Category:</b> Developer Tools &amp; Agentic AI<br/><b>Score:</b> 80/100<br/><b>Source:</b> TechCrunch AI<br/><br/>Google announces guardrails for Gemini to prevent weakening of cryptography.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <title>Google says attacker copied Gemini 4 Hydrogen and Carbon code</title>
+      <link>https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</link>
+      <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</guid>
+      <pubDate>Tue, 29 Dec 2026 14:16:35 +0000</pubDate>
+      <category>Major Releases &amp; Announcements</category>
+      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 86/100<br/><b>Source:</b> Hacker News<br/><br/>Google discloses unauthorized exfiltration of Gemini 4 Hydrogen and Carbon code from testing environment.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>Show HN: Stem Fission, a new music source separation model</title>
@@ -29,7 +21,23 @@
       <guid isPermaLink="true">https://github.com/facebookresearch/stem-fission</guid>
       <pubDate>Mon, 28 Dec 2026 21:28:47 +0000</pubDate>
       <category>Tools &amp; Open Source</category>
-      <description><![CDATA[<b>Category:</b> Tools &amp; Open Source<br/><b>Score:</b> 78/100<br/><b>Source:</b> Hacker News<br/><br/>Meta Research releases Stem Fission, a new music source separation model.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Tools &amp; Open Source<br/><b>Score:</b> 82/100<br/><b>Source:</b> Hacker News<br/><br/>Facebook Research releases Stem Fission, a new music source separation model on GitHub.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
+      <title>Dedicated cryptanalysis safeguards for Gemini</title>
+      <link>https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</guid>
+      <pubDate>Sun, 27 Dec 2026 14:50:31 +0000</pubDate>
+      <category>Industry News</category>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 82/100<br/><b>Source:</b> Google DeepMind<br/><br/>Google DeepMind announces dedicated cryptanalysis safeguards added to Gemini model.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
+      <title>Anthropic removes Claude feature that silently scanned your devices</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner</guid>
+      <pubDate>Tue, 29 Dec 2026 11:12:53 +0000</pubDate>
+      <category>Major Releases &amp; Announcements</category>
+      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 80/100<br/><b>Source:</b> Hacker News<br/><br/>Anthropic removes hidden device scanning feature from Claude after community discovery.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>Mistral AI discloses breach, asks users to rotate credentials</title>
@@ -37,15 +45,15 @@
       <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/</guid>
       <pubDate>Mon, 28 Dec 2026 18:06:20 +0000</pubDate>
       <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 74/100<br/><b>Source:</b> Hacker News<br/><br/>Mistral AI discloses a security breach and asks users to rotate credentials.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 80/100<br/><b>Source:</b> Hacker News<br/><br/>Mistral AI discloses security breach and asks users to rotate credentials.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
-      <title>Fraude – Anthropic Wall of Shame</title>
-      <link>https://edison-land.github.io/fraude/?lang=en</link>
-      <guid isPermaLink="true">https://edison-land.github.io/fraude/?lang=en</guid>
-      <pubDate>Mon, 28 Dec 2026 20:39:57 +0000</pubDate>
-      <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 70/100<br/><b>Source:</b> Hacker News<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <title>Google says it’s adding guardrails to prevent Gemini from weakening cryptography</title>
+      <link>https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/</guid>
+      <pubDate>Sun, 27 Dec 2026 19:32:22 +0000</pubDate>
+      <category>Developer Tools &amp; Agentic AI</category>
+      <description><![CDATA[<b>Category:</b> Developer Tools &amp; Agentic AI<br/><b>Score:</b> 80/100<br/><b>Source:</b> TechCrunch AI<br/><br/>Google announces guardrails to prevent Gemini from weakening cryptographic standards.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>Removing a fraud prevention test from Claude</title>
@@ -53,7 +61,7 @@
       <guid isPermaLink="true">https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude</guid>
       <pubDate>Tue, 29 Dec 2026 01:18:53 +0000</pubDate>
       <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 68/100<br/><b>Source:</b> Hacker News<br/><br/>Anthropic removes a fraud prevention test from Claude.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 74/100<br/><b>Source:</b> Hacker News<br/><br/>Anthropic officially documents removal of fraud prevention test module from Claude.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>Check if Claude Desktop&apos;s hidden device check ran on your computer</title>
@@ -61,7 +69,7 @@
       <guid isPermaLink="true">https://github.com/LayoutXML/Umber-Finch-check</guid>
       <pubDate>Mon, 28 Dec 2026 20:36:56 +0000</pubDate>
       <category>Major Releases &amp; Announcements</category>
-      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 68/100<br/><b>Source:</b> Hacker News<br/><br/>A tool to check if Claude Desktop ran hidden device checks on user computers.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 74/100<br/><b>Source:</b> Hacker News<br/><br/>Tool released to check if Claude Desktop&apos;s device scanning module ran on user&apos;s computer.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>Claude Desktop ran hidden system checks on users&apos; PCs</title>
@@ -69,7 +77,7 @@
       <guid isPermaLink="true">https://www.neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs/</guid>
       <pubDate>Mon, 28 Dec 2026 18:51:26 +0000</pubDate>
       <category>Major Releases &amp; Announcements</category>
-      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 64/100<br/><b>Source:</b> Hacker News<br/><br/>Claude Desktop was found to have run hidden system checks on user computers.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 70/100<br/><b>Source:</b> Hacker News<br/><br/>Reporting confirms Claude Desktop executed hidden system checks on user computers.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI</title>
@@ -77,7 +85,31 @@
       <guid isPermaLink="true">https://github.com/Aligned-Institute/owasp-llm-procurement-checklist</guid>
       <pubDate>Mon, 28 Dec 2026 20:15:36 +0000</pubDate>
       <category>Tools &amp; Open Source</category>
-      <description><![CDATA[<b>Category:</b> Tools &amp; Open Source<br/><b>Score:</b> 62/100<br/><b>Source:</b> Hacker News<br/><br/>OWASP LLM and NIST AI vendor procurement checklist and CLI tool released.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Tools &amp; Open Source<br/><b>Score:</b> 68/100<br/><b>Source:</b> Hacker News<br/><br/>OWASP LLM and NIST AI 600-1 vendor procurement toolkit released on GitHub.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
+      <title>Sony updates PlayStation privacy policy with AI rules users can&apos;t opt out of</title>
+      <link>https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html</link>
+      <guid isPermaLink="true">https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html</guid>
+      <pubDate>Tue, 29 Dec 2026 11:37:46 +0000</pubDate>
+      <category>Industry News</category>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 64/100<br/><b>Source:</b> Hacker News<br/><br/>Sony updates PlayStation privacy policy to enable AI training on user data with no opt-out option.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
+      <title>Anthropic under fire for hoovering up metadata on Claude users</title>
+      <link>https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502</link>
+      <guid isPermaLink="true">https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502</guid>
+      <pubDate>Tue, 29 Dec 2026 05:03:20 +0000</pubDate>
+      <category>Major Releases &amp; Announcements</category>
+      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 58/100<br/><b>Source:</b> Hacker News<br/><br/>Critical reporting on Anthropic&apos;s metadata collection practices from Claude users.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
+      <title>AI is making everything sound the same</title>
+      <link>https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/</link>
+      <guid isPermaLink="true">https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/</guid>
+      <pubDate>Tue, 29 Dec 2026 05:47:47 +0000</pubDate>
+      <category>Industry News</category>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 52/100<br/><b>Source:</b> Hacker News<br/><br/>Opinion piece argues AI-generated content is creating sonic homogeneity.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>2026 was the year that AI changed security forever</title>
@@ -85,31 +117,15 @@
       <guid isPermaLink="true">https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/</guid>
       <pubDate>Mon, 28 Dec 2026 13:00:38 +0000</pubDate>
       <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 56/100<br/><b>Source:</b> Ars Technica<br/><br/>Ars Technica retrospective on AI&apos;s impact on security in 2026.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 50/100<br/><b>Source:</b> Ars Technica<br/><br/>Year-end analysis of AI&apos;s impact on cybersecurity landscape in 2026.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
-      <title>Can a word-guessing game keep AI under control?</title>
-      <link>https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/</guid>
-      <pubDate>Mon, 28 Dec 2026 21:27:00 +0000</pubDate>
-      <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 50/100<br/><b>Source:</b> TechCrunch AI<br/><br/>Article on using perplexity as a potential speed limit mechanism for AI.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>Anthropic is stealing researchers&apos; work and banning their accounts?</title>
-      <link>https://twitter.com/centendwiz/status/2137249654743941211</link>
-      <guid isPermaLink="true">https://twitter.com/centendwiz/status/2137249654743941211</guid>
-      <pubDate>Mon, 28 Dec 2026 12:36:17 +0000</pubDate>
-      <category>Research &amp; Papers</category>
-      <description><![CDATA[<b>Category:</b> Research &amp; Papers<br/><b>Score:</b> 40/100<br/><b>Source:</b> Hacker News<br/><br/>Unsubstantiated complaint site about Anthropic.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>When OpenAI ships your roadmap: 5 lessons for AI founders in 2027</title>
-      <link>https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/</guid>
-      <pubDate>Mon, 28 Dec 2026 20:33:01 +0000</pubDate>
+      <title>[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion</title>
+      <link>https://latent.space/p/ainews-declaude/</link>
+      <guid isPermaLink="true">https://latent.space/p/ainews-declaude/</guid>
+      <pubDate>Tue, 29 Dec 2026 06:27:20 +0000</pubDate>
       <category>Major Releases &amp; Announcements</category>
-      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 38/100<br/><b>Source:</b> TechCrunch AI<br/><br/>Lessons for AI founders based on OpenAI&apos;s product roadmap.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 36/100<br/><b>Source:</b> Latent Space<br/><br/>Newsletter commentary mixing market data with critical opinion about Anthropic sentiment.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
   </channel>
 </rss>
