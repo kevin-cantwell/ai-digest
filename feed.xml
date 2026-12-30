@@ -5,7 +5,7 @@
     <link>https://kevin-cantwell.github.io/ai-digest/</link>
     <description>Curated AI news, updated hourly</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 21:43:24 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 02:25:14 +0000</lastBuildDate>
     <atom:link href="https://kevin-cantwell.github.io/ai-digest/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s</title>
@@ -13,7 +13,7 @@
       <guid isPermaLink="true">https://github.com/simeronAI/marlin</guid>
       <pubDate>Tue, 29 Dec 2026 15:45:09 +0000</pubDate>
       <category>Tools &amp; Open Source</category>
-      <description><![CDATA[<b>Category:</b> Tools &amp; Open Source<br/><b>Score:</b> 88/100<br/><b>Source:</b> Hacker News<br/><br/>Marlin-4B, a 2.6GB model, achieves performance comparable to much larger models at high throughput, representing a notable efficiency breakthrough.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Tools &amp; Open Source<br/><b>Score:</b> 88/100<br/><b>Source:</b> Hacker News<br/><br/>Marlin-4B, a 2.6GB model, achieves performance comparable to much larger models with high throughput.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model</title>
@@ -21,7 +21,7 @@
       <guid isPermaLink="true">https://kantiai.com/</guid>
       <pubDate>Tue, 29 Dec 2026 14:34:56 +0000</pubDate>
       <category>Tools &amp; Open Source</category>
-      <description><![CDATA[<b>Category:</b> Tools &amp; Open Source<br/><b>Score:</b> 76/100<br/><b>Source:</b> Hacker News<br/><br/>Kanti TTS releases a 254KB CPU-only open-source neural text-to-speech model, demonstrating significant model compression.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Tools &amp; Open Source<br/><b>Score:</b> 76/100<br/><b>Source:</b> Hacker News<br/><br/>Kanti TTS releases a 254KB CPU-only open-source neural text-to-speech model.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>Anthropic removes Claude feature that silently scanned your devices</title>
@@ -29,15 +29,15 @@
       <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner</guid>
       <pubDate>Tue, 29 Dec 2026 11:12:53 +0000</pubDate>
       <category>Major Releases &amp; Announcements</category>
-      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 74/100<br/><b>Source:</b> Hacker News<br/><br/>Anthropic removes a fraud prevention feature from Claude that was scanning user devices, addressing privacy concerns.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 74/100<br/><b>Source:</b> Hacker News<br/><br/>Anthropic removes a Claude feature that performed device scanning without clear user disclosure.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
-      <title>Removing a fraud prevention test from Claude</title>
-      <link>https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude</link>
-      <guid isPermaLink="true">https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude</guid>
-      <pubDate>Tue, 29 Dec 2026 01:18:53 +0000</pubDate>
-      <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 74/100<br/><b>Source:</b> Hacker News<br/><br/>Anthropic&apos;s official announcement of removing a fraud prevention test from Claude.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <title>Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX</title>
+      <link>https://github.com/colombo-77/trapman</link>
+      <guid isPermaLink="true">https://github.com/colombo-77/trapman</guid>
+      <pubDate>Tue, 29 Dec 2026 11:30:35 +0000</pubDate>
+      <category>Tools &amp; Open Source</category>
+      <description><![CDATA[<b>Category:</b> Tools &amp; Open Source<br/><b>Score:</b> 72/100<br/><b>Source:</b> Hacker News<br/><br/>Open-source honeypot project designed to trap and study AI attack agents.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong</title>
@@ -45,15 +45,7 @@
       <guid isPermaLink="true">https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/</guid>
       <pubDate>Tue, 29 Dec 2026 16:35:56 +0000</pubDate>
       <category>Developer Tools &amp; Agentic AI</category>
-      <description><![CDATA[<b>Category:</b> Developer Tools &amp; Agentic AI<br/><b>Score:</b> 70/100<br/><b>Source:</b> Hacker News<br/><br/>Interview with security expert Niels Provos discussing AI agents and security implications, mixing expert perspective with opinion.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>Anthropic under fire for hoovering up metadata on Claude users</title>
-      <link>https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502</link>
-      <guid isPermaLink="true">https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502</guid>
-      <pubDate>Tue, 29 Dec 2026 05:03:20 +0000</pubDate>
-      <category>Major Releases &amp; Announcements</category>
-      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 70/100<br/><b>Source:</b> Hacker News<br/><br/>The Register reports on Anthropic&apos;s metadata collection practices from Claude users and resulting backlash.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Developer Tools &amp; Agentic AI<br/><b>Score:</b> 70/100<br/><b>Source:</b> Hacker News<br/><br/>Interview with security expert discussing bcrypt, honeypots, and AI agent safety concerns.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>Sony updates PlayStation privacy policy with AI rules users can&apos;t opt out of</title>
@@ -61,15 +53,7 @@
       <guid isPermaLink="true">https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html</guid>
       <pubDate>Tue, 29 Dec 2026 11:37:46 +0000</pubDate>
       <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 64/100<br/><b>Source:</b> Hacker News<br/><br/>Sony updates PlayStation privacy policy to allow AI training on personal data without opt-out, touching on AI policy implications.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>AI is making everything sound the same</title>
-      <link>https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/</link>
-      <guid isPermaLink="true">https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/</guid>
-      <pubDate>Tue, 29 Dec 2026 05:47:47 +0000</pubDate>
-      <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 58/100<br/><b>Source:</b> Hacker News<br/><br/>Essay exploring concerns about homogenization in AI-generated content across media.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 64/100<br/><b>Source:</b> Hacker News<br/><br/>Sony updates PlayStation privacy policy to enable AI training on user data with no opt-out.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>2026 was the year that AI changed security forever</title>
@@ -77,15 +61,7 @@
       <guid isPermaLink="true">https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/</guid>
       <pubDate>Mon, 28 Dec 2026 13:00:38 +0000</pubDate>
       <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 56/100<br/><b>Source:</b> Ars Technica<br/><br/>Ars Technica retrospective on how AI impacted security in 2026, year-end analysis with mixed substance.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>DeepSeek Flash 1214 Outperforms Mythos 5.1 on ZkSecurity Vulnerability Benchmark</title>
-      <link>https://twitter.com/zksecurityXYZ/status/2137707657607979038</link>
-      <guid isPermaLink="true">https://twitter.com/zksecurityXYZ/status/2137707657607979038</guid>
-      <pubDate>Tue, 29 Dec 2026 08:49:39 +0000</pubDate>
-      <category>Research &amp; Papers</category>
-      <description><![CDATA[<b>Category:</b> Research &amp; Papers<br/><b>Score:</b> 54/100<br/><b>Source:</b> Hacker News<br/><br/>Benchmark comparison showing DeepSeek Flash 1214 performance on a vulnerability assessment, based on single Twitter source.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 62/100<br/><b>Source:</b> Ars Technica<br/><br/>Analysis of how AI impacted cybersecurity landscape throughout 2026.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>Show HN: Chorus Review – multimodal review to solve the code review bottleneck</title>
@@ -93,47 +69,31 @@
       <guid isPermaLink="true">https://buildwithchorus.com/review</guid>
       <pubDate>Tue, 29 Dec 2026 03:15:26 +0000</pubDate>
       <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 50/100<br/><b>Source:</b> Hacker News<br/><br/>Show HN for Chorus Review, a code review tool using multimodal AI, self-promotional product announcement.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 60/100<br/><b>Source:</b> Hacker News<br/><br/>Startup product announcement for multimodal code review tool.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
-      <title>XPeng CEO says humanoid robots could become more profitable than its cars</title>
-      <link>https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/</guid>
-      <pubDate>Tue, 29 Dec 2026 20:15:00 +0000</pubDate>
+      <title>AI is making everything sound the same</title>
+      <link>https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/</link>
+      <guid isPermaLink="true">https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/</guid>
+      <pubDate>Tue, 29 Dec 2026 05:47:47 +0000</pubDate>
       <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 50/100<br/><b>Source:</b> TechCrunch AI<br/><br/>XPeng CEO commentary on potential profitability of humanoid robots versus automobiles, speculative executive prediction.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 58/100<br/><b>Source:</b> Hacker News<br/><br/>Analysis of homogenization effects in AI-generated content.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
-      <title>Trust in Claude Is Eroding</title>
-      <link>https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding</link>
-      <guid isPermaLink="true">https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding</guid>
-      <pubDate>Tue, 29 Dec 2026 20:46:58 +0000</pubDate>
-      <category>Major Releases &amp; Announcements</category>
-      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 40/100<br/><b>Source:</b> Hacker News<br/><br/>Opinion piece linking to coverage about erosion of trust in Claude, primarily commentary.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <title>Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture</title>
+      <link>https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:02:26 +0000</pubDate>
+      <category>Industry News</category>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 56/100<br/><b>Source:</b> TechCrunch AI<br/><br/>Report on discrepancy between Meta&apos;s public AI messaging and private leadership concerns.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
-      <title>Claude Deleted the Work. Anthropic Filed the Patent. You&apos;re Holding the Bag</title>
-      <link>https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability</link>
-      <guid isPermaLink="true">https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability</guid>
-      <pubDate>Tue, 29 Dec 2026 19:02:16 +0000</pubDate>
-      <category>Major Releases &amp; Announcements</category>
-      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 40/100<br/><b>Source:</b> Hacker News<br/><br/>Speculative opinion piece about Anthropic&apos;s patent practices, lacks substantive reporting.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>Datasette video advent calendar retrospective</title>
-      <link>https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/</guid>
-      <pubDate>Tue, 29 Dec 2026 20:24:35 +0000</pubDate>
-      <category>Research &amp; Papers</category>
-      <description><![CDATA[<b>Category:</b> Research &amp; Papers<br/><b>Score:</b> 38/100<br/><b>Source:</b> Simon Willison<br/><br/>Retrospective blog post about a video advent calendar project, not substantively about AI technology.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion</title>
-      <link>https://latent.space/p/ainews-declaude/</link>
-      <guid isPermaLink="true">https://latent.space/p/ainews-declaude/</guid>
-      <pubDate>Tue, 29 Dec 2026 06:27:20 +0000</pubDate>
-      <category>Major Releases &amp; Announcements</category>
-      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 36/100<br/><b>Source:</b> Latent Space<br/><br/>Newsletter coverage of Anthropic sentiment combining news aggregation with stock commentary, primarily hype.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <title>Nvidia’s biggest startup bets since 2023, from AI labs to robots</title>
+      <link>https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/</guid>
+      <pubDate>Tue, 29 Dec 2026 16:05:00 +0000</pubDate>
+      <category>Industry News</category>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 56/100<br/><b>Source:</b> TechCrunch AI<br/><br/>Overview of Nvidia&apos;s major startup investments in AI and robotics since 2023.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>When OpenAI ships your roadmap: 5 lessons for AI founders in 2027</title>
@@ -141,7 +101,55 @@
       <guid isPermaLink="true">https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/</guid>
       <pubDate>Mon, 28 Dec 2026 20:33:01 +0000</pubDate>
       <category>Major Releases &amp; Announcements</category>
-      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 32/100<br/><b>Source:</b> TechCrunch AI<br/><br/>Opinion/advice piece for AI founders based on OpenAI&apos;s product strategy, not substantive technical news.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 50/100<br/><b>Source:</b> TechCrunch AI<br/><br/>As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
+      <title>DeepSeek Flash 1214 Outperforms Mythos 5.1 on ZkSecurity Vulnerability Benchmark</title>
+      <link>https://twitter.com/zksecurityXYZ/status/2137707657607979038</link>
+      <guid isPermaLink="true">https://twitter.com/zksecurityXYZ/status/2137707657607979038</guid>
+      <pubDate>Tue, 29 Dec 2026 08:49:39 +0000</pubDate>
+      <category>Research &amp; Papers</category>
+      <description><![CDATA[<b>Category:</b> Research &amp; Papers<br/><b>Score:</b> 48/100<br/><b>Source:</b> Hacker News<br/><br/>Benchmark comparison claim between DeepSeek and another model on a security benchmark.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
+      <title>Anthropic Uses Scientists&apos; Research While Blocking Their Work</title>
+      <link>https://www.chosun.com/english/industry-en/2026/12/29/O5YGP2OLTZADJDC7QMEZRZ7ZBM/</link>
+      <guid isPermaLink="true">https://www.chosun.com/english/industry-en/2026/12/29/O5YGP2OLTZADJDC7QMEZRZ7ZBM/</guid>
+      <pubDate>Tue, 29 Dec 2026 22:40:36 +0000</pubDate>
+      <category>Research &amp; Papers</category>
+      <description><![CDATA[<b>Category:</b> Research &amp; Papers<br/><b>Score:</b> 44/100<br/><b>Source:</b> Hacker News<br/><br/>Report alleging Anthropic uses researchers&apos; work while restricting their publications.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
+      <title>[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion</title>
+      <link>https://latent.space/p/ainews-declaude/</link>
+      <guid isPermaLink="true">https://latent.space/p/ainews-declaude/</guid>
+      <pubDate>Tue, 29 Dec 2026 06:27:20 +0000</pubDate>
+      <category>Major Releases &amp; Announcements</category>
+      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 42/100<br/><b>Source:</b> Latent Space<br/><br/>Newsletter commentary on developer sentiment toward Anthropic.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
+      <title>Trust in Claude Is Eroding</title>
+      <link>https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding</link>
+      <guid isPermaLink="true">https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding</guid>
+      <pubDate>Tue, 29 Dec 2026 20:46:58 +0000</pubDate>
+      <category>Major Releases &amp; Announcements</category>
+      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 40/100<br/><b>Source:</b> Hacker News<br/><br/>Opinion piece about declining trust in Claude.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
+      <title>Claude Deleted the Work. Anthropic Filed the Patent. You&apos;re Holding the Bag</title>
+      <link>https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability</link>
+      <guid isPermaLink="true">https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability</guid>
+      <pubDate>Tue, 29 Dec 2026 19:02:16 +0000</pubDate>
+      <category>Major Releases &amp; Announcements</category>
+      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 40/100<br/><b>Source:</b> Hacker News<br/><br/>Opinion piece speculating about Anthropic patent practices.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
+      <title>Datasette video advent calendar retrospective</title>
+      <link>https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/</guid>
+      <pubDate>Tue, 29 Dec 2026 20:24:35 +0000</pubDate>
+      <category>Research &amp; Papers</category>
+      <description><![CDATA[<b>Category:</b> Research &amp; Papers<br/><b>Score:</b> 32/100<br/><b>Source:</b> Simon Willison<br/><br/>Personal retrospective about advent calendar content.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
   </channel>
 </rss>
