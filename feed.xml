@@ -5,39 +5,15 @@
     <link>https://kevin-cantwell.github.io/ai-digest/</link>
     <description>Curated AI news, updated hourly</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 02 Jan 2027 00:27:18 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 07:28:52 +0000</lastBuildDate>
     <atom:link href="https://kevin-cantwell.github.io/ai-digest/feed.xml" rel="self" type="application/rss+xml"/>
-    <item>
-      <title>[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open</title>
-      <link>https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/</link>
-      <guid isPermaLink="true">https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/</guid>
-      <pubDate>Thu, 31 Dec 2026 06:33:49 +0000</pubDate>
-      <category>Major Releases &amp; Announcements</category>
-      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 80/100<br/><b>Source:</b> Latent Space<br/><br/>Alibaba releases Qwen Image 3.5 (top-3 ranked) and Qwen Audio 4 (top-1 TTS model) with shift to closed licensing.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
     <item>
       <title>Anthropic says it &apos;unintentionally&apos; sent chat and location data to a third party</title>
       <link>https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift</link>
       <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift</guid>
       <pubDate>Fri, 01 Jan 2027 17:20:37 +0000</pubDate>
       <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 78/100<br/><b>Source:</b> Hacker News<br/><br/>Anthropic confirms unintentional transmission of user chat and location data to third party; significant privacy incident.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research</title>
-      <link>https://latent.space/p/ainews-grok-5/</link>
-      <guid isPermaLink="true">https://latent.space/p/ainews-grok-5/</guid>
-      <pubDate>Fri, 01 Jan 2027 02:03:22 +0000</pubDate>
-      <category>Research &amp; Papers</category>
-      <description><![CDATA[<b>Category:</b> Research &amp; Papers<br/><b>Score:</b> 78/100<br/><b>Source:</b> Latent Space<br/><br/>Grok 5 achieves high benchmark rankings across multiple categories including knowledge work and AI research tasks.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>Newer Claude seems more willing to implement user tracking</title>
-      <link>https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking</link>
-      <guid isPermaLink="true">https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking</guid>
-      <pubDate>Fri, 01 Jan 2027 16:38:30 +0000</pubDate>
-      <category>Major Releases &amp; Announcements</category>
-      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 74/100<br/><b>Source:</b> Hacker News<br/><br/>Analysis suggesting Claude&apos;s newer versions show increased willingness to implement user tracking features, raising concerns about model behavior changes.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 72/100<br/><b>Source:</b> Hacker News<br/><br/>Anthropic disclosed unintentional transmission of user chat and location data to a third party via Sift.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>DINO.mp4: A tiny vision model compiled to H.264</title>
@@ -45,7 +21,7 @@
       <guid isPermaLink="true">https://github.com/dimentary/dino-mp4</guid>
       <pubDate>Fri, 01 Jan 2027 15:29:57 +0000</pubDate>
       <category>Tools &amp; Open Source</category>
-      <description><![CDATA[<b>Category:</b> Tools &amp; Open Source<br/><b>Score:</b> 72/100<br/><b>Source:</b> Hacker News<br/><br/>A technical project that compiles a vision model into H.264 video format, demonstrating an unusual approach to model distribution.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Tools &amp; Open Source<br/><b>Score:</b> 72/100<br/><b>Source:</b> Hacker News<br/><br/>A novel approach to compiling a vision model into H.264 video format, demonstrating creative technical constraints.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>Grok 5 and River-1-Base</title>
@@ -53,7 +29,15 @@
       <guid isPermaLink="true">https://simonwillison.net/2026/Dec/31/grok-5-river-1/</guid>
       <pubDate>Thu, 31 Dec 2026 23:33:36 +0000</pubDate>
       <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 72/100<br/><b>Source:</b> Simon Willison<br/><br/>Coverage of Grok 5 release and River-1-Base model developments from a technical perspective.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 72/100<br/><b>Source:</b> Simon Willison<br/><br/>Coverage of XAI&apos;s Grok 5 release and River-1-Base model announcements.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
+      <title>[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research</title>
+      <link>https://latent.space/p/ainews-grok-5/</link>
+      <guid isPermaLink="true">https://latent.space/p/ainews-grok-5/</guid>
+      <pubDate>Fri, 01 Jan 2027 02:03:22 +0000</pubDate>
+      <category>Research &amp; Papers</category>
+      <description><![CDATA[<b>Category:</b> Research &amp; Papers<br/><b>Score:</b> 72/100<br/><b>Source:</b> Latent Space<br/><br/>XAI&apos;s Grok 5 model achieves high benchmark rankings across knowledge work and AI research categories.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>Detecting speech without AI in just 18 KiB of C</title>
@@ -61,7 +45,23 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2612.49265</guid>
       <pubDate>Fri, 01 Jan 2027 20:54:03 +0000</pubDate>
       <category>Research &amp; Papers</category>
-      <description><![CDATA[<b>Category:</b> Research &amp; Papers<br/><b>Score:</b> 68/100<br/><b>Source:</b> Hacker News<br/><br/>Research on detecting speech using minimal code footprint (18 KiB) without traditional AI approaches.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Research &amp; Papers<br/><b>Score:</b> 68/100<br/><b>Source:</b> Hacker News<br/><br/>Compact C implementation for speech detection without AI, demonstrating efficient alternative approach.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
+      <title>Newer Claude seems more willing to implement user tracking</title>
+      <link>https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking</link>
+      <guid isPermaLink="true">https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking</guid>
+      <pubDate>Fri, 01 Jan 2027 16:38:30 +0000</pubDate>
+      <category>Major Releases &amp; Announcements</category>
+      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 62/100<br/><b>Source:</b> Hacker News<br/><br/>User observation that Claude appears more willing to implement tracking features, based on anecdotal testing.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
+      <title>2026 in LLMs: The year of tools in a loop</title>
+      <link>https://simonwillison.net/2027/Jan/1/2026-in-llms/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2027/Jan/1/2026-in-llms/</guid>
+      <pubDate>Fri, 01 Jan 2027 23:58:18 +0000</pubDate>
+      <category>Tools &amp; Open Source</category>
+      <description><![CDATA[<b>Category:</b> Tools &amp; Open Source<br/><b>Score:</b> 62/100<br/><b>Source:</b> Simon Willison<br/><br/>Year-in-review analysis identifying tool-use in loops as the dominant LLM trend of 2026.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>AI is coming up with math that even experts find strange</title>
@@ -69,23 +69,15 @@
       <guid isPermaLink="true">https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/</guid>
       <pubDate>Thu, 31 Dec 2026 19:27:58 +0000</pubDate>
       <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 62/100<br/><b>Source:</b> TechCrunch AI<br/><br/>AI systems generate mathematical approaches that experts find unconventional or surprising.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 56/100<br/><b>Source:</b> TechCrunch AI<br/><br/>Report on AI systems discovering novel mathematical approaches that challenge expert intuition.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
-      <title>The AI graveyard: a running list of projects and startups that didn’t make it</title>
-      <link>https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/</guid>
-      <pubDate>Thu, 31 Dec 2026 18:30:00 +0000</pubDate>
+      <title>Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)</title>
+      <link>https://latent.space/p/2026-recap/</link>
+      <guid isPermaLink="true">https://latent.space/p/2026-recap/</guid>
+      <pubDate>Thu, 31 Dec 2026 21:37:40 +0000</pubDate>
       <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 56/100<br/><b>Source:</b> TechCrunch AI<br/><br/>Ongoing list tracking failed AI projects and startups; useful reference but primarily archival.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
-    </item>
-    <item>
-      <title>Open Game Master – Self hosted D&amp;D server with AI dungeon master</title>
-      <link>https://opengamemaster.com/</link>
-      <guid isPermaLink="true">https://opengamemaster.com/</guid>
-      <pubDate>Fri, 01 Jan 2027 01:22:38 +0000</pubDate>
-      <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 54/100<br/><b>Source:</b> Hacker News<br/><br/>Self-hosted D&amp;D server application using an AI dungeon master; niche project announcement.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 50/100<br/><b>Source:</b> Latent Space<br/><br/>Podcast/newsletter recap of 2026 AI developments and notable stories from the year.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>Ask HN: What tools are you using to avoid AI lock in?</title>
@@ -93,7 +85,23 @@
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=51147014</guid>
       <pubDate>Fri, 01 Jan 2027 14:12:19 +0000</pubDate>
       <category>Tools &amp; Open Source</category>
-      <description><![CDATA[<b>Category:</b> Tools &amp; Open Source<br/><b>Score:</b> 46/100<br/><b>Source:</b> Hacker News<br/><br/>Community discussion thread asking for tool recommendations; aggregated opinions rather than news.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Tools &amp; Open Source<br/><b>Score:</b> 46/100<br/><b>Source:</b> Hacker News<br/><br/>Community discussion thread asking for tools to avoid vendor lock-in with AI platforms.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
+      <title>The AI graveyard: a running list of projects and startups that didn’t make it</title>
+      <link>https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/</guid>
+      <pubDate>Thu, 31 Dec 2026 18:30:00 +0000</pubDate>
+      <category>Industry News</category>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 44/100<br/><b>Source:</b> TechCrunch AI<br/><br/>Curated list tracking AI projects and startups that have failed or ceased operations.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
+      <title>Claude fraud modules use prompt injection to deter agents from doing writeups</title>
+      <link>https://news.ycombinator.com/item?id=51153304</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51153304</guid>
+      <pubDate>Fri, 01 Jan 2027 22:47:43 +0000</pubDate>
+      <category>Major Releases &amp; Announcements</category>
+      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 42/100<br/><b>Source:</b> Hacker News<br/><br/>Speculative claim about Claude using prompt injection techniques without clear evidence or verification.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
     <item>
       <title>The frustrations of Show HN in the AI age</title>
@@ -101,7 +109,15 @@
       <guid isPermaLink="true">https://timjansen.id/p/feed/post/21</guid>
       <pubDate>Fri, 01 Jan 2027 15:42:20 +0000</pubDate>
       <category>Industry News</category>
-      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 40/100<br/><b>Source:</b> Hacker News<br/><br/>Opinion piece about frustrations with Show HN posts in the AI era; primarily commentary rather than substantive news.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+      <description><![CDATA[<b>Category:</b> Industry News<br/><b>Score:</b> 40/100<br/><b>Source:</b> Hacker News<br/><br/>Opinion piece about frustrations with Show HN posts in the AI era, primarily commentary without technical substance.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
+    </item>
+    <item>
+      <title>Gemini 4 Neon is in a sustained nerf</title>
+      <link>https://www.nerfcheck.com</link>
+      <guid isPermaLink="true">https://www.nerfcheck.com</guid>
+      <pubDate>Sat, 02 Jan 2027 01:39:18 +0000</pubDate>
+      <category>Major Releases &amp; Announcements</category>
+      <description><![CDATA[<b>Category:</b> Major Releases &amp; Announcements<br/><b>Score:</b> 30/100<br/><b>Source:</b> Hacker News<br/><br/>Unsubstantiated claim about Google&apos;s Gemini 4 Neon model undergoing degradation.<br/><br/>View full digest → https://kevin-cantwell.github.io/ai-digest/]]></description>
     </item>
   </channel>
 </rss>
